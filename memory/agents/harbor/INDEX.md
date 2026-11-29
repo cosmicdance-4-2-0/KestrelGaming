@@ -1,5 +1,7 @@
 # Harbor — Continuity index
 
+- [Arcology PR #8 R1 — Harbor ARC-H01 zero-size resize corrected, scoped ACCEPT](2026-11-29-arcology-pr8-harbor-resize-r1-hc14.md) — six exact-source lifecycle checks, 196/196 Node and 23/23 browser CI; M2 human gate remains pending.
+
 - [IDIW Issue #23 / PR #24 — Harbor contact/publication decision-packet ACCEPT](2026-11-22-idiw-pr24-decision-packet-harbor-hc13.md) — exact-head eight structural checks; owner IDIW-031–033 respected, 13 release gates stay open/blocked, no live contact or cutover authority.
 
 - [IDIW PR #22 R1 — Harbor H22-01 resolved, scoped ACCEPT](2026-11-22-idiw-pr22-r1-harbor-output-accept-hc12.md) — exact-head forged-external deletion refused; report symlink guards and no-request controls passed; H22-02 remains scratch-only recovery limit.
