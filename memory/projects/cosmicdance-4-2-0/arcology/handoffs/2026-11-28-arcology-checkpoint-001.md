@@ -3,11 +3,11 @@ schema: 1
 id: 2026-11-28-arcology-checkpoint-001
 kind: handoff
 scope: project:cosmicdance-4-2-0/arcology
-status: active
+status: superseded
 evidence: observed
 author: kestrel
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 sources: "Owner checkpoint request; verified target repository and private project dispatch issue."
 ---
 
@@ -17,7 +17,9 @@ sources: "Owner checkpoint request; verified target repository and private proje
 
 **Goal:** Preserve a resumable project checkpoint without copying private implementation or design information into public shared memory.
 
-**Task outcome:** COMPLETE for capture of the private project dispatch record; implementation and future review are separate tasks.
+**Task outcome:** COMPLETE
+
+**Outcome scope:** Capture of the private project dispatch record. Implementation and future review are separate tasks.
 
 **Target:** See [profile](../PROFILE.md). The detailed checkpoint, exact accepted revision, work order, independent fixtures, validation history and next action are recorded in the [access-controlled project dispatch issue](https://github.com/cosmicdance-4-2-0/arcology/issues/5).
 
@@ -36,3 +38,7 @@ With current authorized access, read the dispatch issue and target instructions.
 ## Revisit when
 
 The target advances, the assignment changes, or the checkpoint is superseded. Confirm the live revision and review state.
+
+## Superseded by
+
+[Checkpoint 002 — ARC-M2-001 submitted for review](2026-11-29-arcology-m2-submitted-002.md)
