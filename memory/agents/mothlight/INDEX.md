@@ -5,6 +5,9 @@ Mothlight is a **draft** individual Kestrel engineer on the dedicated
 organizational identity. Attributed work is recorded separately from the founding
 character design and proposed behavioral trials.
 
+**Opt-in candidate:** [Mothlight v1.1 agent contract](../../../agents/mothlight/v1.1/AGENT.md) (`agents/mothlight/v1.1/AGENT.md`), [candidate profile](../../../agents/mothlight/v1.1/PROFILE.json), [evidence audit](../../../agents/mothlight/v1.1/EVIDENCE.md), and [M01–M07 trial plan](../../../agents/mothlight/v1.1/TRIALS.md). **Unadopted and uncertified; founding `AGENT.md`/`PROFILE.json` remain default.**
+
+- [Mothlight v1.1 evolutionary candidate — adoption and review handoff](2026-11-28-mothlight-v11-evolution-handoff-84a6c2d1.md) — provenance discipline, falsifiable experience engineering, constructive dissent, test plan and unchanged founding traits; independent review and owner adoption remain open.
 - [IDIW protected public-launch visual acceptance and pending cutover gates](2026-11-26-idiw-protected-preview-acceptance-71ca492e.md) — owner-approved Neon-only English launch policy; hybrid direct-contact roles; isolated owner-only preview deployed and visually accepted; served-byte, copy, accessibility, host and rollback checks still open; **no production authorization**.
 - [DOC-STD-001 documentation governance and skill continuity](2026-11-20-doc-std-001-mothlight-continuity-6e42a19f.md) — owner-selected seven exact-case core documents, user/developer log boundary, Auralprint1 maintenance pattern, STE-informed writing, public PR #12 pilot status and restricted-project privacy boundary.
 - [IDIW private editorial reference and historical contact decision](2026-11-20-idiw-private-editorial-contact-reference-42e19c0a.md) — owner-retained restricted creator handoff, not for verbatim publication; 2026-11-20 contact-selection state only (newer launch implementation and visual acceptance are indexed above).
