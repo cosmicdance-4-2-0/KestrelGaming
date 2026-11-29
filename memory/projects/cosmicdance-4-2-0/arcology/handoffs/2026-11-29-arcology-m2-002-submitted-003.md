@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-arcology-m2-002-submitted-003
 kind: handoff
 scope: project:cosmicdance-4-2-0/arcology
-status: active
+status: superseded
 evidence: observed
 author: kestrel
 created: 2026-11-29
 updated: 2026-11-29
-sources: "Owner work order ARC-M2-002 in session; target main@b7683b8; local npm run check on branch claude/load-kestrel-rps970; target pull request 8."
+sources: "Owner work order ARC-M2-002 in session; target main@b7683b8; local npm run check on branch claude/load-kestrel-rps970; target pull request 8, merged into main as cc1d73f."
 ---
 
 # Checkpoint 003 — ARC-M2-002 submitted for review
@@ -49,3 +49,7 @@ The target is access-controlled. Implementation and design details stay in the t
 ## Revisit when
 
 Pull request 8 merges or closes, the owner records an M2 decision, or operator results arrive. Confirm the live revision and review state first.
+
+## Superseded by
+
+[Checkpoint 004](2026-11-29-arcology-m2-002-merged-004.md): the owner merged pull request 8 after the full review team.

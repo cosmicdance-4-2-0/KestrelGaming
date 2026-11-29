@@ -7,7 +7,7 @@ status: active
 evidence: observed
 author: kestrel
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 sources: "Owner request to register Arcology; GitHub repository metadata and project-owned instructions inspected."
 ---
 
@@ -18,7 +18,7 @@ sources: "Owner request to register Arcology; GitHub repository metadata and pro
 - Target: [cosmicdance-4-2-0/arcology](https://github.com/cosmicdance-4-2-0/arcology).
 - The target is access-controlled. This public shared-memory record is deliberately a locator, not a copy of the private project.
 - Load project-owned instructions, current revision, work order, and review evidence from the target after confirming access. The target remains authoritative. Do not infer permissions from this registration.
-- See [checkpoint 001](handoffs/2026-11-28-arcology-checkpoint-001.md) for the current resume pointer.
+- See [checkpoint 004](handoffs/2026-11-29-arcology-m2-002-merged-004.md) for the current resume pointer. The [project index](INDEX.md) lists the earlier checkpoints.
 
 ## Evidence
 
