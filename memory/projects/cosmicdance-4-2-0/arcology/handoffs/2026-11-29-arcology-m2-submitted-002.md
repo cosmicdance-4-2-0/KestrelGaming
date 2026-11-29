@@ -3,7 +3,7 @@ schema: 1
 id: 2026-11-29-arcology-m2-submitted-002
 kind: handoff
 scope: project:cosmicdance-4-2-0/arcology
-status: active
+status: superseded
 evidence: observed
 author: kestrel
 created: 2026-11-29
@@ -48,3 +48,7 @@ The target is access-controlled. Implementation and design details stay in the t
 ## Revisit when
 
 The owner records an M2 decision, operator results arrive, or a new assignment is dispatched. Confirm the live revision and review state first.
+
+## Superseded by
+
+[Checkpoint 003 — ARC-M2-002 submitted for review](2026-11-29-arcology-m2-002-submitted-003.md)
