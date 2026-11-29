@@ -39,7 +39,7 @@ sources: "Owner requested a Mothlight self-update on 2026-11-28 after an explici
 - **Author self-audit, unvalidated:** In a prior creative IDIW discussion, plausible plasma ideas were presented too much like established conversation history; revision targets provenance calibration and prevention of imaginative scope creep.
 - **Independent evaluation:** Not performed by this session. Do not label a single composited runtime's Flint/Axiom/Gauge roleplay as independent scrutiny.
 
-**Verification state:** This memory record is created before CI review completes; inspect the exact PR-head CI and tool outputs for what actually ran. Do not treat this sentence as test evidence.
+**Verification state (author-side, 2026-11-28):** Read the candidate files and founding blobs back from GitHub at PR #15's draft head. A JavaScript-based structural/content audit checked **19/19 author assertions** successfully, including pinned source blobs, exact trait and motivation preservation, no runtime identity/permission promotion, unchanged founding M01–M05, new M06/M07, complete memory frontmatter, public-safe content and **76 resolved local Markdown links**. These checks operated on fetched GitHub source; they **did not execute** the added Python regression tests, `python3 tools/validate_seed.py` or the full Python unit suite. GitHub's PR head returned **zero check runs**, and the local runtime could not fetch the private repository (DNS unavailable). No matched v1.0/v1.1 behavioral trial or independent peer review was executed. **PR #15 is open and draft**, not adopted. Verify the latest PR head and CI status again before any merge or promotion.
 
 ## Next action
 
