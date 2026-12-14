@@ -346,7 +346,7 @@ class CommittedContentTests(Workspace):
         self.write("guide.md", "See [readme](README.md).\n")   # fixed only in the working tree
         self.assertEqual(self.findings("FAIL", "links")[0], [])
         committed = self.findings("FAIL", "links", ref="HEAD")[0]
-        self.assertEqual([i["message"] for i in committed], ["Broken relative link: missing.md"])
+        self.assertEqual([i["message"] for i in committed], ["Broken relative link: missing.md (not in this revision)."])
 
     def test_untracked_target_of_tracked_document_requires_review(self):
         self.init_git()
