@@ -103,7 +103,11 @@ class SeedValidatorTests(unittest.TestCase):
 
     def test_invalid_dates_and_reversed_dates(self):
         original = (self.root / RECORD).read_text()
-        for value, expected in [("2026-02-30", "day is out of range"), ("2026-10-01", "Updated date precedes")]:
+        for value, expected in [
+            ("2026-02-30", "Invalid calendar date: updated"),
+            ("2025-02-29", "Invalid calendar date: updated"),
+            ("2026-10-01", "Updated date precedes"),
+        ]:
             with self.subTest(value=value):
                 self.write(RECORD, original.replace("updated: 2026-11-02", "updated: " + value))
                 self.assert_error(expected)
@@ -123,7 +127,9 @@ class SeedValidatorTests(unittest.TestCase):
         # project. Registration despite alternate paths is tested separately.
         self.write("memory/INDEX.md", "# Memory index\n\n[Projects](projects/INDEX.md)\n")
         self.write("memory/projects/INDEX.md", "# Project catalog\n")
-        self.assert_error("Unreachable memory file: " + PROJECT + "/INDEX.md")
+        # The validator reports OS-native relative paths; Path keeps the exact
+        # match on POSIX and Windows alike.
+        self.assert_error("Unreachable memory file: " + str(Path(PROJECT, "INDEX.md")))
 
     def test_project_index_must_be_registered_even_if_linked_elsewhere(self):
         self.write("memory/projects/INDEX.md", "# Project catalog\n")
@@ -183,6 +189,21 @@ class SeedValidatorTests(unittest.TestCase):
 
     def test_pixijs_vendor_license_metadata_is_accepted(self):
         self.assertEqual(validate(self.root), [])
+
+    def test_pixijs_vendor_allows_escaped_quotes_in_description(self):
+        self.replace("skills/pixijs-3d/SKILL.md",
+                     "description: 'Use", "description: 'PixiJS''s 3D support. Use")
+        self.assertEqual(validate(self.root), [])
+
+    def test_pixijs_vendor_rejects_malformed_single_quoted_description(self):
+        self.replace("skills/pixijs-3d/SKILL.md",
+                     "description: 'Use", "description: 'PixiJS's 3D support. Use")
+        self.assert_error("Invalid single-quoted scalar: description")
+
+    def test_first_party_skill_rejects_single_quoted_description(self):
+        self.write("skills/kestrel-recall/SKILL.md",
+                   "---\nname: kestrel-recall\ndescription: 'Recall memory'\n---\nFind a record.\n")
+        self.assert_error("Expected plain or double-quoted scalar: description")
 
     def test_first_party_skills_cannot_add_vendor_license(self):
         self.replace("skills/kestrel-recall/SKILL.md",
