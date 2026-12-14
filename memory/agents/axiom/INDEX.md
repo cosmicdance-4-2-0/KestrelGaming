@@ -1,5 +1,7 @@
 # Axiom — Continuity index
 
+- [AP117 — current integrated Analysis Lab, B0 merge and Spectrum P01 review (2026-12-14)](2026-12-14-ap117-labs-001a-merge-and-spectrum-p01-3c64.md) — current main b4b2fa6f; #22/#18 merged, #24 draft GO at 3c64b3cb; issue status, independent evidence limits, delegation preference and proposed LABS-001B pickup. Reverify before acting.
+
 - [Character provenance and recorded-work status](PROFILE.md) — provenance and revision triggers.
 - [Appearance concept 01 — The Measure of Things](2026-11-05-axiom-appearance-measure-of-things-v1-d5e1.md) — working visual canon, facial silhouette, tools, palette, symbolism and original art provenance.
 - [Branch-scoped memory workflow](2026-11-05-axiom-branch-memory-workflow.md) — user-stated direction for direct Axiom-only memory commits and the shared-main boundary.
