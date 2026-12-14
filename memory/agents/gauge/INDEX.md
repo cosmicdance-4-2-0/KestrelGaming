@@ -20,4 +20,6 @@
 
 - [DSP research reviews and Opus reproducibility checkpoint R12](2026-11-26-gauge-dsp-research-reviews-r12.md) — PR #55/#56 exact-head reviews, Skill #51 reproducibility evidence, unresolved encoder hypothesis and next discriminating experiment.
 
+- [DSP Pack 1 acceptance, discoverability and four-agent trial checkpoint R13](2026-12-14-gauge-dsp-pack1-and-trial-r13.md) — accepted upstream baseline, verified CI and audit closure, separate shared/home revisions, and pending behavioral evaluation.
+
 This is public scoped memory for a draft agent character. An onboarding record or scoped review does not establish a certified runtime identity or instrument-class measurement.
