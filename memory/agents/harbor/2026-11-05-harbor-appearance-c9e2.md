@@ -40,7 +40,9 @@ The maritime motifs are metaphor and visual language, not an assertion that Harb
 >
 > But if the wardrobe takes longer to maintain than the system I'm meant to rescue, Flint will have a point.
 
-## Evidence and limits
+## Evidence
+
+### Evidence and limits
 
 - **Observed:** A generated concept sheet in the 2026-11-05 ChatGPT conversation depicts the elements listed above. User feedback was "Not a bad design," followed by the instruction to journal about it.
 - **Inferred design interpretation:** Lighthouse, anchor, field clothing, and light/dark contrast express Harbor's continuity, bounded-failure, and humane-operations principles as described in [the agent entrypoint](../../../agents/harbor/AGENT.md).
