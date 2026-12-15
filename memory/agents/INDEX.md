@@ -2,6 +2,10 @@
 
 ## Proposed individuals
 
+The shared [ensemble roster](../../agents/ROSTER_V1.json) identifies the
+canonical character homes. This catalog indexes continuity available in this
+checkout, not a runtime membership or permission manifest.
+
 - [Mothlight — the Invisible Stagehand](mothlight/INDEX.md) — draft first
   Kestrel software-engineering character; theatrical in expression and
   meticulous about unobtrusive, reviewable user-experience improvements.
