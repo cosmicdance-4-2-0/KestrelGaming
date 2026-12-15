@@ -54,7 +54,7 @@ def prose(text: str) -> str:
     return re.sub(r"(`+).*?\1", "", "\n".join(output))
 
 
-def frontmatter(text: str) -> tuple[dict[str, str], str]:
+def frontmatter(text: str, *, single_quoted_description: bool = False) -> tuple[dict[str, str], str]:
     """Parse the documented flat scalar subset, never arbitrary YAML objects."""
     lines = text.splitlines()
     if not lines or lines[0] != "---":
@@ -78,6 +78,10 @@ def frontmatter(text: str) -> tuple[dict[str, str], str]:
                 value = json.loads(value)
             except ValueError:
                 raise ValueError(f"Invalid quoted scalar: {key}") from None
+        elif single_quoted_description and key == "description" and value.startswith("'"):
+            if not re.fullmatch(r"'(?:[^']|'')*'", value):
+                raise ValueError(f"Invalid single-quoted scalar: {key}")
+            value = value[1:-1].replace("''", "'")
         elif not value or value[0] in "[{'&*!|>" or ": " in value or " #" in value:
             raise ValueError(f"Expected plain or double-quoted scalar: {key}")
         if not isinstance(value, str) or not value.strip():
@@ -170,7 +174,12 @@ def validate(root: Path) -> list[str]:
             for field in ("created", "updated"):
                 if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", data[field]):
                     raise ValueError(f"Invalid ISO date: {field}")
-                date.fromisoformat(data[field])
+                try:
+                    date.fromisoformat(data[field])
+                except ValueError as exc:
+                    # Python versions format calendar-range errors differently.
+                    # Give callers and tests a stable validation diagnostic.
+                    raise ValueError(f"Invalid calendar date: {field}") from exc
             if data["updated"] < data["created"]:
                 raise ValueError("Updated date precedes created date")
             expected, index = scope_for(path, root)
@@ -227,9 +236,14 @@ def validate(root: Path) -> list[str]:
                 errors.append(f"Scope index not registered in {catalog}: {path.relative_to(root)}")
         if path.is_relative_to(root / "skills") and path.name == "SKILL.md":
             try:
-                data, body = frontmatter(texts[path])
-                if set(data) != {"name", "description"}:
-                    raise ValueError("Skill needs name and description only")
+                is_vendored_pixijs = path.parent.name == "pixijs" or path.parent.name.startswith("pixijs-")
+                data, body = frontmatter(texts[path], single_quoted_description=is_vendored_pixijs)
+                required_fields = {"name", "description"}
+                allowed_fields = required_fields | ({"license"} if is_vendored_pixijs else set())
+                if not required_fields.issubset(data) or not set(data).issubset(allowed_fields):
+                    raise ValueError("Skill needs name and description only (PixiJS vendor may include MIT license)")
+                if "license" in data and data["license"] != "MIT":
+                    raise ValueError("Vendored PixiJS license must be MIT")
                 if not SLUG.fullmatch(data["name"]) or len(data["name"]) > 64 or data["name"] != path.parent.name:
                     raise ValueError("Invalid skill name or directory mismatch")
                 if not body.strip() or "TODO" in texts[path]:
