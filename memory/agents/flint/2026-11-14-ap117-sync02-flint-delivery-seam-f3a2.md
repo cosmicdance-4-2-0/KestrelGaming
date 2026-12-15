@@ -23,7 +23,9 @@ This is **not** a general pub/sub broker. No dynamic topic registry, cross-provi
 
 **Critical finding unique to this remit:** the exported `createSpectrumStream.accept` currently checks `Float32Array` samples for finiteness *inside* the per-sample loop. If a proposed implementation calls external subscriber callbacks as soon as each window completes, a forged CP2-labelled block with several valid initial windows followed by a nonfinite late sample could expose “ready” windows **before** `accept()` throws and resets to unavailable. Consumer reentrancy or a callback exception could similarly interrupt a block halfway through. A non-reentrant pull mailbox gives the host a clear publication/rollback/fault boundary. Prevalidate the entire incoming PCM block (or prove the entire ingress is already validated); on any later producer exception, fence and flush all unconsumed events from the affected generation and report an explicit break, never allow a half-failed `accept` to claim continuous stream delivery.
 
-## Evidence and source receipt
+## Evidence
+
+### Evidence and source receipt
 
 - **User attachment inspected in this session:** `Auralprint_117_Six_Engineer_Synchronization.md` by Axiom, prepared 2026-11-07, sections 1–9. This is a human-dispatched shared architecture design request, not implementation authorization.
 - **App baseline actually fetched:** [`cosmicdance-4-2-0/ap_117_KESTREL@0531e734a2ece59cd877ea8659069efee2e0a905`](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/tree/0531e734a2ece59cd877ea8659069efee2e0a905); confirmed live `main` matched at inspection. Project `AGENTS.md` blob `52b35815987bec8424e37418a819d9557762aafb`; `docs/ARCHITECTURE.md` `546e5b7083a2972db7bc7bd6fe016bb4ba6f0142`; `docs/CP3_FREQUENCY.md` `0d65f1aa912cd3c7d19884c4472acc8622172e28`.

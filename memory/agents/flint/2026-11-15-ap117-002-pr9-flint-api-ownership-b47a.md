@@ -26,7 +26,9 @@ A smaller synchronous per-completion callback or `accept()` returning a batch sa
 
 **PASS is scoped to a bounded proof and existing trusted built-ins**, not device-latency certification, hostile plugin isolation, unlimited recording history, or approval of the broadest valid FFT/hop configuration for live main-thread use. The owner's remaining merge/acceptance decision is separate.
 
-## Evidence — exact source receipt
+## Evidence
+
+### Evidence — exact source receipt
 
 - **Assignment:** [Axiom's PR #9 dispatch](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/9#issuecomment-6891240452), comment ID `6891240452` (explicit review only).
 - **PR:** [AP117-002 PR #9](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/9), head `35ae476ec8d59c300de877381f84ec7b8c59a1fa`, base `0531e734a2ece59cd877ea8659069efee2e0a905`, one commit ahead/zero behind, draft/open/not merged when examined; live `main` matched pinned base. **No later head is covered by this verdict.**
