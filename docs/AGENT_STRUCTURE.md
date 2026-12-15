@@ -1,8 +1,8 @@
 # Kestrel Agent Structure — Version 1.0
 
-**Status:** Proposed operational documentation / role-loading contract  
-**Scope:** Branch-per-individual engineering agents in \`cosmicdance-4-2-0/KestrelGaming\`  
-**Existing character model:** \`KestrelAgentCharacter\`, profile schema \`0.1\`  
+**Status:** Proposed operational documentation / role-loading contract\
+**Scope:** Branch-per-individual engineering agents in \`cosmicdance-4-2-0/KestrelGaming\`\
+**Existing character model:** \`KestrelAgentCharacter\`, profile schema \`0.1\`\
 **Not:** A runnable agent host, an SOI constitution amendment, or a grant of permissions
 
 > **Shared discipline; independent minds; evidence-based collaboration.**
@@ -53,6 +53,11 @@ catalog with one character's identity. Instead, merge **shared** improvements
 (approved skills, procedures, validators, documentation) separately through
 reviewed PRs. Keep character-specific changes in the agent's home branch.
 
+When syncing a home, preserve its resident declaration in `AGENTS.md` and
+keep the shared [role selection rules](AGENT_PICKUP.md#role-selection).
+The declaration identifies the resident for a deliberate launch. Reading
+the file during a review leaves the reviewer's role unchanged.
+
 The first intended character homes are:
 
 | Character | Home | Reasoning tendency |
@@ -67,9 +72,10 @@ The first intended character homes are:
 
 These are design intents. No claim of a real model's behavioral distinctiveness
 or of authenticated runtime membership follows from creating these branches.
-The shared ensemble catalog is separately proposed in
-[engineering party PR #1](https://github.com/cosmicdance-4-2-0/KestrelGaming/pull/1);
-until that PR is merged, it is **not** part of the \`main\` baseline.
+The shared ensemble catalog was integrated into Cosmic Dance's main through
+[engineering party PR #1](https://github.com/cosmicdance-4-2-0/KestrelGaming/pull/1)
+and is included in this checkout. The catalog remains a proposed team design;
+its presence does not instantiate agents or merge their individual homes.
 
 ## 3. Agent home directory contract
 

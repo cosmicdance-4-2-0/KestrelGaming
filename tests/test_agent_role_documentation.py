@@ -36,6 +36,36 @@ class IndividualAgentContractDocumentation(unittest.TestCase):
         self.assertIn("Role pickup receipt", pickup)
         self.assertIn("independent", structure.lower())
 
+    def test_pickup_preserves_home_selection(self):
+        # A clean merge can retain every identity link and still append the
+        # old fallback. Check both sources, including wrapped or bold text.
+        for path in (ROOT / "AGENTS.md", PICKUP):
+            with self.subTest(path=path):
+                prose = " ".join(path.read_text(encoding="utf-8").replace("**", "").split())
+                self.assertNotRegex(
+                    prose, r"(?i)if (?:no character|none) is selected, remain generic Kestrel"
+                )
+                self.assertIn("Launching a verified home selects its resident", prose)
+                self.assertIn("leaves the current role unchanged", prose)
+
+    def test_launch_decisions(self):
+        text = PICKUP.read_text(encoding="utf-8")
+        section = text.partition("## Role selection\n")[2].partition("\n## ")[0]
+        table = section.partition("| --- | --- | --- |\n")[2].partition("\n\n")[0]
+        rows = [
+            tuple(cell.strip() for cell in row.strip("|").split("|"))
+            for row in table.splitlines()
+        ]
+        self.assertCountEqual(rows, [
+            ("None", "None", "Generic Kestrel"),
+            ("Named", "None", "Named engineer"),
+            ("None", "Verified", "Resident engineer"),
+            ("Named", "Same engineer", "Named engineer"),
+            ("Named", "Different engineer", "Block pickup"),
+            ("Unknown", "Any", "Block pickup"),
+            ("Any", "Unverified", "Block pickup"),
+        ])
+
     def test_template_has_distinct_personality_and_evidence_contract(self):
         prose = PERSONA.read_text(encoding="utf-8")
         for heading in (

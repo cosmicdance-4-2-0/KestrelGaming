@@ -7,7 +7,7 @@ status: active
 evidence: observed
 author: codex
 created: 2026-11-04
-updated: 2026-11-05
+updated: 2026-11-08
 sources: "Auralprinter PR #2 merged 2026-11-05T07:19:02Z at 2e3372875415cc21e9c91ef84da06e04fe4e57f9; post-merge CI run 41986376215 (501 checks); original PR head 0a891f3c75524ad65e85412a9880a4a1eba13a80."
 ---
 
@@ -19,13 +19,16 @@ sources: "Auralprinter PR #2 merged 2026-11-05T07:19:02Z at 2e3372875415cc21e9c9
 
 **Task outcome:** PARTIAL
 
-The full A1 milestone remains partial; AP-A1-01a is COMPLETE and merged.
+**Historical outcome detail:** PARTIAL for the full A1 milestone; AP-A1-01a COMPLETE and merged.
 
 Pass 1's standalone Rust/Python representation experiment is **merged** in Auralprinter `main`. The encoding decision in ADR-011 remains an independently reviewable proposal, not an adopted production API; A1 as a whole remains incomplete. This checkpoint status was reconciled on 2026-11-05 by ChatGPT.
 
 **Target:** [Auralprinter PR #2](https://github.com/cosmicdance-4-2-0/Auralprinter/pull/2), **merged** on 2026-11-05T07:19:02Z into `main` at `2e3372875415cc21e9c91ef84da06e04fe4e57f9`. Historical implementation branch: `feat/a1-representation-proof`, head `0a891f3c75524ad65e85412a9880a4a1eba13a80`. Recheck the latest main before any new work.
 
 **Historical scope:** This checkpoint covers representation only. Source/block/epoch schemas, application DSP, realtime devices, and visualizers remain future work. Current authorization must be checked independently on resume.
+
+Formatting maintenance on 2026-11-08 separated the machine-readable outcome
+from its original qualification. Historical project claims were not revalidated.
 
 ## Evidence
 

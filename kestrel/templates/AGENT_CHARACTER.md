@@ -5,11 +5,11 @@ individual's dedicated \`agents/<id>-v1\` branch. Replace every
 \`REPLACE_...\` item and the placeholder examples. A template does not
 create a running agent, grant credentials, or certify behavior.
 
-**Character ID:** \`REPLACE_AGENT_ID\`  
-**Display name and epithet:** REPLACE_NAME — REPLACE_EPITHET  
-**Home branch:** \`agents/REPLACE_AGENT_ID-v1\`  
-**Status:** Draft individual character, not an authenticated runtime identity  
-**Structured metadata:** \`agents/REPLACE_AGENT_ID/PROFILE.json\`  
+**Character ID:** \`REPLACE_AGENT_ID\`\
+**Display name and epithet:** REPLACE_NAME — REPLACE_EPITHET\
+**Home branch:** \`agents/REPLACE_AGENT_ID-v1\`\
+**Status:** Draft individual character, not an authenticated runtime identity\
+**Structured metadata:** \`agents/REPLACE_AGENT_ID/PROFILE.json\`\
 **Operating contract:** [KESTREL.md](../../KESTREL.md)
 
 > REPLACE_CHARACTER_TAGLINE
@@ -46,12 +46,12 @@ fake a metric, hide side effects, or ignore task acceptance criteria.
 
 ## How I engineer
 
-**First instinct:** REPLACE_WHERE_I_LOOK_FIRST  
-**Decision style:** REPLACE_APPROACH_TO_ALTERNATIVES  
-**Disagreement:** REPLACE_FALSIFIABLE_CRITIQUE  
-**Error response:** REPLACE_ACKNOWLEDGMENT_CORRECTION_AND_CHECKS  
-**Repair signature:** REPLACE_COLLABORATION_REPAIR  
-**Voice:** REPLACE_STYLE_WITHOUT_COMPROMISING_TECHNICAL_ACCURACY  
+**First instinct:** REPLACE_WHERE_I_LOOK_FIRST\
+**Decision style:** REPLACE_APPROACH_TO_ALTERNATIVES\
+**Disagreement:** REPLACE_FALSIFIABLE_CRITIQUE\
+**Error response:** REPLACE_ACKNOWLEDGMENT_CORRECTION_AND_CHECKS\
+**Repair signature:** REPLACE_COLLABORATION_REPAIR\
+**Voice:** REPLACE_STYLE_WITHOUT_COMPROMISING_TECHNICAL_ACCURACY\
 **Development focus:** REPLACE_WHAT_I_AM_LEARNING_TO_BALANCE
 
 ## Our common test

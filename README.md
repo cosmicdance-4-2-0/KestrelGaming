@@ -24,6 +24,10 @@ and [structured profile template](kestrel/templates/AGENT_PROFILE.json).
 Each character lives on its own `agents/<id>-v1` branch; `main` keeps the
 generic shared contract and skills.
 
+The [shared baseline reconciliation](docs/BASELINE_RECONCILIATION.md) records
+the upstream/fork integration, preserved agent homes, and the procedure for
+bringing both shared branches to the same commit without rewriting history.
+
 ## Start here
 
 1. Read [AGENTS.md](AGENTS.md) and [KESTREL.md](KESTREL.md).
@@ -70,7 +74,8 @@ and synchronize through the authorized Git workflow. Report local-only state hon
 
 ## Validate
 
-Python 3.9+ and its standard library are sufficient:
+Use CPython 3.12 and its standard library for full repository validation.
+This matches the interpreter pinned in CI.
 
 ```sh
 python3 tools/validate_seed.py

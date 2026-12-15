@@ -1,8 +1,8 @@
 # Kestrel Engineering Ensemble — Founding Party v1
 
-**Status:** Proposed characters committed on separate branches; **no host has embodied or benchmarked this team**  
-**Date:** 2026-11-03  
-**Manifest:** [ROSTER_V1.json](../agents/ROSTER_V1.json)  
+**Status:** Proposed characters committed on separate branches; **no host has embodied or benchmarked this team**\
+**Date:** 2026-11-03\
+**Manifest:** [ROSTER_V1.json](../agents/ROSTER_V1.json)\
 **Shared operating contract:** [KESTREL.md](../KESTREL.md)
 
 > **Seven engineering instincts. One problem. No manufactured consensus.**

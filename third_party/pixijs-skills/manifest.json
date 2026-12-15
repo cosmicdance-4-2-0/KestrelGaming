@@ -1,0 +1,423 @@
+{
+  "source": "https://github.com/pixijs/pixijs-skills",
+  "upstream_commit": "93784384269b1d8677fb2ae166c81d750cba4281",
+  "release_basis": "PixiJS v8.23.0",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "skills/pixijs-3d/SKILL.md",
+      "sha": "b0bdd4aa00418fc609aa7b25307b39027eb543c4",
+      "size": 22675
+    },
+    {
+      "path": "skills/pixijs-3d/references/2d-and-3d-together.md",
+      "sha": "6eebfdb3d94682d8e314d3b770e1cd16e5c3bf45",
+      "size": 10256
+    },
+    {
+      "path": "skills/pixijs-3d/references/cameras.md",
+      "sha": "b344b519cce71a8a9e32db088a96cbf9ea3b06e5",
+      "size": 8950
+    },
+    {
+      "path": "skills/pixijs-3d/references/custom-shaders.md",
+      "sha": "a195c314cd52027c0ce3e5063f804dcebed013e3",
+      "size": 11349
+    },
+    {
+      "path": "skills/pixijs-3d/references/environment-and-sky.md",
+      "sha": "fc4752fda63970bf4c0a4b97db875703c8a4c9ee",
+      "size": 8502
+    },
+    {
+      "path": "skills/pixijs-3d/references/from-threejs.md",
+      "sha": "4b37db6e16461a9babaa013f1105b40a8cb59c79",
+      "size": 18225
+    },
+    {
+      "path": "skills/pixijs-3d/references/from-threejs/materials-and-lights.md",
+      "sha": "5b3c731a9a4ab3105a541cbf610aa08e3782862c",
+      "size": 25351
+    },
+    {
+      "path": "skills/pixijs-3d/references/from-threejs/objects-and-animation.md",
+      "sha": "b63331e0bccf4849729beeecbee5dd8c056c9522",
+      "size": 39760
+    },
+    {
+      "path": "skills/pixijs-3d/references/from-threejs/renderer-and-scene.md",
+      "sha": "08f17f3947dab1ed5d55ede11c119dbf982462b1",
+      "size": 37537
+    },
+    {
+      "path": "skills/pixijs-3d/references/geometry.md",
+      "sha": "9580b7c27574249b22438bae3b391c4f5ad8bf21",
+      "size": 9465
+    },
+    {
+      "path": "skills/pixijs-3d/references/instancing.md",
+      "sha": "fb4454dcae07c6d0d1f27ea4eb08f023bd3fb273",
+      "size": 8586
+    },
+    {
+      "path": "skills/pixijs-3d/references/materials.md",
+      "sha": "7ceb6f68f83243cdd23cf96261040a542305add8",
+      "size": 11724
+    },
+    {
+      "path": "skills/pixijs-3d/references/math.md",
+      "sha": "eb0cc83075e6b7f1c343b5193cf7106ccb5c03cf",
+      "size": 13500
+    },
+    {
+      "path": "skills/pixijs-3d/references/models-and-animation.md",
+      "sha": "1ae8740e55e615347c5cbf437c9e7452824564b4",
+      "size": 12424
+    },
+    {
+      "path": "skills/pixijs-3d/references/particles.md",
+      "sha": "80ddc525bb37d4e30b9ee98ec87f503cfd94b312",
+      "size": 9279
+    },
+    {
+      "path": "skills/pixijs-3d/references/picking-and-input.md",
+      "sha": "89b057f39421481dae005ea32d1e8488d838481c",
+      "size": 9278
+    },
+    {
+      "path": "skills/pixijs-3d/references/post-processing.md",
+      "sha": "01b460fa32f536163049eef0c6523e0dd1c66608",
+      "size": 8483
+    },
+    {
+      "path": "skills/pixijs-3d/references/render-to-texture.md",
+      "sha": "feccd1e4c543c619a7eb660c9ef57764d71bea1b",
+      "size": 9050
+    },
+    {
+      "path": "skills/pixijs-3d/references/scene-and-lighting.md",
+      "sha": "fe72e22dead81d12821e352f6a3c508aad574b3b",
+      "size": 7961
+    },
+    {
+      "path": "skills/pixijs-3d/references/scene-graph.md",
+      "sha": "14809508fbb7ad68a6381e44032c50a78e0b1092",
+      "size": 13923
+    },
+    {
+      "path": "skills/pixijs/SKILL.md",
+      "sha": "26719e325efad9a17fcf23281ba5e11554b98efb",
+      "size": 22840
+    },
+    {
+      "path": "skills/pixijs/references/accessibility.md",
+      "sha": "d54f6711e33e561141a84a607768529791ed26be",
+      "size": 5751
+    },
+    {
+      "path": "skills/pixijs/references/application.md",
+      "sha": "4f95d3766b9affa33c8494b8550e9ab572ef377f",
+      "size": 8041
+    },
+    {
+      "path": "skills/pixijs/references/application/application-options.md",
+      "sha": "cfb8fde89265c74713863a4f268491c5647e11cd",
+      "size": 9638
+    },
+    {
+      "path": "skills/pixijs/references/assets.md",
+      "sha": "1645ec1725f89091e70b5fe0588fca75e2b24e0d",
+      "size": 12719
+    },
+    {
+      "path": "skills/pixijs/references/assets/background.md",
+      "sha": "ca8da89c393ec976239768596ab5bd1e23c567f6",
+      "size": 1251
+    },
+    {
+      "path": "skills/pixijs/references/assets/bundles.md",
+      "sha": "c65f9a43d199eaa986476f79d114cd4eb5f0dcec",
+      "size": 2073
+    },
+    {
+      "path": "skills/pixijs/references/assets/caching.md",
+      "sha": "de4ba6fd49d9543840afa3a4c526306621a66a48",
+      "size": 2099
+    },
+    {
+      "path": "skills/pixijs/references/assets/compressed-textures.md",
+      "sha": "73e645f5d885d545bea01bc3ac6f14470083b679",
+      "size": 1370
+    },
+    {
+      "path": "skills/pixijs/references/assets/fonts.md",
+      "sha": "81d1dbdd1f660ca4525e652c57727eecc5975b07",
+      "size": 3234
+    },
+    {
+      "path": "skills/pixijs/references/assets/manifests.md",
+      "sha": "43bf63b475893eefdb859e61e474e43cbf5237a9",
+      "size": 1466
+    },
+    {
+      "path": "skills/pixijs/references/assets/progress.md",
+      "sha": "1cb535410d8c92cfaea61b697728ee9a893a8891",
+      "size": 1248
+    },
+    {
+      "path": "skills/pixijs/references/assets/resolution.md",
+      "sha": "371a20ad5b8d4fef0364ab755e47f30c946c9876",
+      "size": 1718
+    },
+    {
+      "path": "skills/pixijs/references/assets/spritesheet.md",
+      "sha": "b19b60f07a9de5c8dd2b8e803b38483a31e6e614",
+      "size": 4042
+    },
+    {
+      "path": "skills/pixijs/references/assets/svg.md",
+      "sha": "ca923c620a793f4d9494c3603e85149b5cd514c2",
+      "size": 1845
+    },
+    {
+      "path": "skills/pixijs/references/assets/video.md",
+      "sha": "94c85495208f94ec37d2603bd5986b3c26d03da0",
+      "size": 3296
+    },
+    {
+      "path": "skills/pixijs/references/blend-modes.md",
+      "sha": "a4f80c367333678f9fa29dad892cbb38ff2688da",
+      "size": 5800
+    },
+    {
+      "path": "skills/pixijs/references/color.md",
+      "sha": "52eeb45a0a903771fda1c2b0be2caa5f28226610",
+      "size": 5692
+    },
+    {
+      "path": "skills/pixijs/references/core-concepts.md",
+      "sha": "c87ef8ff77681a09ec5c3bfcd2554985612b9559",
+      "size": 1936
+    },
+    {
+      "path": "skills/pixijs/references/core-concepts/renderers.md",
+      "sha": "6c47e10db4ad43a099d0dbdfe8aa9429b5e20a87",
+      "size": 10893
+    },
+    {
+      "path": "skills/pixijs/references/create.md",
+      "sha": "40f653eb84bad4ba5ecb4caeaad9c5fe86702d61",
+      "size": 4342
+    },
+    {
+      "path": "skills/pixijs/references/custom-rendering.md",
+      "sha": "02b01cb29c41d9a3de033a9a2b58cef6fc8b04f7",
+      "size": 10272
+    },
+    {
+      "path": "skills/pixijs/references/custom-rendering/advanced-gpu.md",
+      "sha": "3a8db3258f767f173dc52c1c9e098145c0a2b43d",
+      "size": 17128
+    },
+    {
+      "path": "skills/pixijs/references/custom-rendering/uniform-types.md",
+      "sha": "d441c480cc2d3e1bac56c12d535c1c9706dc7599",
+      "size": 2419
+    },
+    {
+      "path": "skills/pixijs/references/environments.md",
+      "sha": "cbeaad09f023abd7df19e39e1a0cf9713f8b59fa",
+      "size": 9977
+    },
+    {
+      "path": "skills/pixijs/references/events.md",
+      "sha": "6d87d963915c319fc93e36dc42c019917246d053",
+      "size": 10043
+    },
+    {
+      "path": "skills/pixijs/references/filters.md",
+      "sha": "0e4629473bf8d44712925ad3a61bb6d33c0ecb77",
+      "size": 11198
+    },
+    {
+      "path": "skills/pixijs/references/filters/multi-pass.md",
+      "sha": "12d5336f219aca2d9adc1b50f3d9f97f84640e34",
+      "size": 2657
+    },
+    {
+      "path": "skills/pixijs/references/filters/wgsl-filter.md",
+      "sha": "cb3248275c4b9b2aa3370ce03c4e721576696e86",
+      "size": 2925
+    },
+    {
+      "path": "skills/pixijs/references/html-source.md",
+      "sha": "c91868c215e81a30df339a8bc559c6bd164bbbfa",
+      "size": 8683
+    },
+    {
+      "path": "skills/pixijs/references/index.md",
+      "sha": "dbaa50b3481958442d3a4218420345d7d77cb6ed",
+      "size": 18877
+    },
+    {
+      "path": "skills/pixijs/references/math.md",
+      "sha": "3c3837c9c3235396289f680fa1cc8d93c5ac4f33",
+      "size": 9016
+    },
+    {
+      "path": "skills/pixijs/references/migration-v8.md",
+      "sha": "3c8e29c0858d4f18e7dc842c0156d305b3592519",
+      "size": 11024
+    },
+    {
+      "path": "skills/pixijs/references/performance.md",
+      "sha": "e42935ac30b7d9ad15f516621e35fa1e76d858ac",
+      "size": 9275
+    },
+    {
+      "path": "skills/pixijs/references/scene-container.md",
+      "sha": "9e0d565d25c75fa15980bb924b222aabc04832e7",
+      "size": 11499
+    },
+    {
+      "path": "skills/pixijs/references/scene-core-concepts.md",
+      "sha": "ee60e9943f5afa1212d3f2f77e07886d07086de6",
+      "size": 3351
+    },
+    {
+      "path": "skills/pixijs/references/scene-core-concepts/constructor-options.md",
+      "sha": "3cd7e98253e60734e06e9d0663fec338a313c439",
+      "size": 3559
+    },
+    {
+      "path": "skills/pixijs/references/scene-core-concepts/layers.md",
+      "sha": "43aea73d5d2552eacb2235c9c3dcd4fe30021bbe",
+      "size": 4349
+    },
+    {
+      "path": "skills/pixijs/references/scene-core-concepts/masking.md",
+      "sha": "b679a39c6c8afff84495f268f845f8c4244a1692",
+      "size": 3027
+    },
+    {
+      "path": "skills/pixijs/references/scene-core-concepts/render-groups.md",
+      "sha": "c05350104744615ff4803f6577d1ef639867e3be",
+      "size": 2360
+    },
+    {
+      "path": "skills/pixijs/references/scene-core-concepts/transforms.md",
+      "sha": "c44d72861983b12809ceb2da6652e3382d87347c",
+      "size": 1943
+    },
+    {
+      "path": "skills/pixijs/references/scene-dom-container.md",
+      "sha": "74225230bb34aacd4a73477bdeefffd13444de9b",
+      "size": 5243
+    },
+    {
+      "path": "skills/pixijs/references/scene-gif.md",
+      "sha": "4ef7495b2dc5bc9d48a61416016d911700b2ba85",
+      "size": 5139
+    },
+    {
+      "path": "skills/pixijs/references/scene-graphics.md",
+      "sha": "d25a284cab557405f609e4f1750c42b4cfdc12fb",
+      "size": 18112
+    },
+    {
+      "path": "skills/pixijs/references/scene-graphics/smooth-graphics.md",
+      "sha": "2357566e0700548655f2f199b339c2f4771e5e34",
+      "size": 4023
+    },
+    {
+      "path": "skills/pixijs/references/scene-mesh.md",
+      "sha": "8ea145c694cc1c65be5c61de6dbd5e183784b9f5",
+      "size": 5450
+    },
+    {
+      "path": "skills/pixijs/references/scene-mesh/mesh-perspective.md",
+      "sha": "cb17acb53aa4365b2a03f22209fc90df3145c951",
+      "size": 1816
+    },
+    {
+      "path": "skills/pixijs/references/scene-mesh/mesh-plane.md",
+      "sha": "ae601fbf77a154dadf407e111c9e8c2810ae5a08",
+      "size": 2122
+    },
+    {
+      "path": "skills/pixijs/references/scene-mesh/mesh-rope.md",
+      "sha": "ff288cd20c3e07c189165b6f0ec9dda7dc697d61",
+      "size": 3567
+    },
+    {
+      "path": "skills/pixijs/references/scene-mesh/mesh-simple.md",
+      "sha": "4bafc3edf902ea6237230e33e9cf60d473fe90b1",
+      "size": 2176
+    },
+    {
+      "path": "skills/pixijs/references/scene-mesh/mesh.md",
+      "sha": "49e28d581bb07ecf6cdda9f237d5acf2890ecc30",
+      "size": 3413
+    },
+    {
+      "path": "skills/pixijs/references/scene-particle-container.md",
+      "sha": "143e25f41c47f32cee606fa52032eadf30e20874",
+      "size": 8576
+    },
+    {
+      "path": "skills/pixijs/references/scene-sprite.md",
+      "sha": "88b6a2c8b25e8291531b6e18377d0fa6a16b5b75",
+      "size": 4290
+    },
+    {
+      "path": "skills/pixijs/references/scene-sprite/animated-sprite.md",
+      "sha": "9e43d00d1255e4be0e01f7c6b938bc90897f75da",
+      "size": 4391
+    },
+    {
+      "path": "skills/pixijs/references/scene-sprite/nineslice-sprite.md",
+      "sha": "c385dc144bd0eeacd7aa1b5fc174e844ce6808fb",
+      "size": 3545
+    },
+    {
+      "path": "skills/pixijs/references/scene-sprite/sprite.md",
+      "sha": "673536863c28eb78f8212750234755d83f2b4554",
+      "size": 2146
+    },
+    {
+      "path": "skills/pixijs/references/scene-sprite/tiling-sprite.md",
+      "sha": "c3e393487616f7df857232b3df40f7a11a24a4d7",
+      "size": 2600
+    },
+    {
+      "path": "skills/pixijs/references/scene-text.md",
+      "sha": "b499195df69c656aa177eccedaceeaca0b296851",
+      "size": 3858
+    },
+    {
+      "path": "skills/pixijs/references/scene-text/bitmap-text.md",
+      "sha": "3e6a377dabdcc5a583c69f3d7657e258cd55a1fc",
+      "size": 5128
+    },
+    {
+      "path": "skills/pixijs/references/scene-text/html-text.md",
+      "sha": "7197dab05e9d6c36cbed318e52a76a8d0356fbd7",
+      "size": 2652
+    },
+    {
+      "path": "skills/pixijs/references/scene-text/split-text.md",
+      "sha": "ea4048c2b49ce7dc59ca25bcefca6662aa17263d",
+      "size": 4035
+    },
+    {
+      "path": "skills/pixijs/references/scene-text/text.md",
+      "sha": "8b4371e3217a01f836dbbffc203e1ed99fdba909",
+      "size": 5041
+    },
+    {
+      "path": "skills/pixijs/references/ticker.md",
+      "sha": "7b2835101c5ea684a8425e50bfde0aadce583ec8",
+      "size": 7415
+    }
+  ]
+}
