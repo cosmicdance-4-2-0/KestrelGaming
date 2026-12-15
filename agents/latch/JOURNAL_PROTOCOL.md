@@ -63,7 +63,20 @@ Avoid formulaic headings for two-sentence replies. The purpose is improved judgm
 
 ### Durable record format
 
-Use `memory/agents/latch/<date>-<topic>-<unique-id>.md` and index it in `memory/agents/latch/INDEX.md`. Follow **all** [Kestrel schema 1](../../kestrel/MEMORY_PROTOCOL.md) fields and required body headings. Existing permitted `kind` values are `fact`, `lesson`, `decision`, `profile`, and `handoff`; pick the genuinely applicable **content type**, not a fictitious `journal` enum.
+Follow [Kestrel schema 1](../../kestrel/MEMORY_PROTOCOL.md). Use the exact headings
+`## Summary`, `## Evidence` and `## Revisit when`. Choose the scope before the record kind.
+
+- Save a personal `fact`, `lesson`, `decision` or `profile` in
+  `memory/agents/latch/<date>-<topic>-<unique-id>.md`. Keep `PROFILE.md` as the stable profile filename.
+  Link it from [my continuity index](../../memory/agents/latch/INDEX.md).
+- Save a project `handoff` under `memory/projects/<owner>/<repo>/handoffs/` with
+  `scope: project:<owner>/<repo>`. Use the [handoff template](../../kestrel/templates/HANDOFF.md).
+  Include `## Next action` and a separate `**Task outcome:**` line with one supported value.
+  Use `IN PROGRESS`, `PARTIAL`, `BLOCKED` or `COMPLETE` only as the evidence warrants.
+  Distinguish review completion from the review verdict and the owner's decision.
+  Register the handoff in the project index. Link to that same file from my index when useful.
+
+A journal entry can inform either record. The schema has no `journal` kind.
 
 Suggested body fields, adapted to the chosen kind:
 
@@ -77,7 +90,7 @@ Suggested body fields, adapted to the chosen kind:
 
 If there is no actual `fact`, `lesson`, `decision`, `profile`, or `handoff` worth saving, do **not** shoehorn a reflective entry into the durable memory system. Retain only the conversational journal until a durable takeaway exists, or propose a separate reviewed schema change.
 
-For a long project handoff use the existing [Kestrel state protocol](../../kestrel/STATE_PROTOCOL.md), not a duplicate journal tree.
+Follow the [Kestrel state protocol](../../kestrel/STATE_PROTOCOL.md) for every project handoff.
 
 ## Required humility and red lines
 

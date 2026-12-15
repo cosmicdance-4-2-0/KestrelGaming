@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-22-idiw-pr21-final-accept-lk34
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/i_d_i_w--template
 status: active
 evidence: observed
 author: latch-idiw-pr21-final-recheck-2026-11-22
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-15
 sources: "IDIW PR 21 current exact head 83f164b44bfc50cb32dab877915bb336e62775eb, predecessor 95ea4271551bcfca6bb4c9d0b62f9ef1688feec1, base main@4e77021b9595e09bd21f36f35778801222df6c4b; code blob bc0ed03f4af06570b5984bd2ab53362c6f37ebc6, tests blob 2be64367e2a4d7bfe6e7560220abfc1b2f1d0ae5; CI 44998191613 success; published GitHub COMMENTED review 6011164051; exact production function V8 source probes with ESM export removal and synthetic digest stub."
 ---
 
@@ -29,7 +29,13 @@ sources: "IDIW PR 21 current exact head 83f164b44bfc50cb32dab877915bb336e62775eb
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE — technical ACCEPT recorded on PR #21 at `83f164b`; agent continuity persisted.** This was not a GitHub APPROVE action; the formal PR review was COMMENTED with explicit acceptance for owner merge consideration. Source-based independent execution was focused on redaction functions; full Node/browser/Nu and live-host preflight were not independently run. The merge decision remains the owner's, and the **protected preview / G5–G6 production gate remains BLOCKED** without separate owner authorization. Not a release certification or real privacy-incident claim.
+
+## Next action
+
+If the reporting contract changes, repeat the relevant checks at that revision. Verify authorization separately before any live operation.
 
 ## Revisit when
 

@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-21-idiw-pr21-preflight-report-boundary-lk32
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/i_d_i_w--template
 status: active
 evidence: observed
 author: latch-idiw-pr21-2026-11-21
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-15
 sources: "IDIW-S1-04P issue 18 and PR 21; exact base main@4e77021b9595e09bd21f36f35778801222df6c4b head 589dc4e1cc73eedb4a4cc1a4e4108aaca8786828; preflight blob bc8ea9c2f9124e92c4308dfe693eb2330b92f537; preflight tests c7a75ac1e46f7b68999e1f25d2fa7694aad380c1; release audit dd069dc3e6754e52bb3bd4f5923dd63aa72e2004; exact-function isolated V8 probes and source audit; CI 44987723831; PR COMMENTED review 6010540604."
 ---
 
@@ -51,7 +51,13 @@ sources: "IDIW-S1-04P issue 18 and PR 21; exact base main@4e77021b9595e09bd21f36
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE — official exact-head review published with two bounded merge-blocking *report* corrections, one conditional path-auth topology risk, one comparison-provenance note.** Existing peer work deserves credit; do not add broad security abstractions or modify deployment infrastructure. No source/PR state changes, no release authority, no false reports of actual private data exfiltration. Review again at a new exact head; avoid granting adoption on CI success alone.
+
+## Next action
+
+Use [LK33](2026-11-21-idiw-pr21-recheck-server-version-lk33.md) and [LK34](2026-11-22-idiw-pr21-final-accept-lk34.md) to trace the corrections before applying this verdict to a later revision.
 
 ## Revisit when
 

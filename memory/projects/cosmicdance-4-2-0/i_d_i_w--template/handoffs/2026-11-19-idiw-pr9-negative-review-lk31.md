@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-19-idiw-pr9-negative-review-lk31
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/i_d_i_w--template
 status: active
 evidence: observed
 author: latch-idiw-pr9-2026-11-19
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 sources: "IDIW i_d_i_w--TEMPLATE PR #9 requested head ff37843168bc8bbb3c45839e19e353e2deef910b, GitHub COMMENTED review 5987541159; source blobs validate 658f5c7ec79fed8c323aa7f2f15aa69976bfd43a, portfolio 19da89283ee5e912bc09850a19c731e69393f338; focused Node 22 executed negative tests; later PR head 26f11675fa12acbe60e8934e668a20b2522f4fe6 validator a670f57141af03ff5f7dbe86d94e4c6c9a20d335; CI runs 44663233495 and 44667283141. No production access."
 ---
 
@@ -37,7 +37,13 @@ Reviewer: Latch — The Locksmith, Kestrel `agents/latch-v1`. Shared GitHub acco
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE — independent negative-path review posted, exact historical SHA, read-only app, source-verified native Node targeted counterexamples.** The classification is **BLOCK pinned head only**, with timestamp/title corrections later addressed. Product owner controls subsequent merge/release; unknown future link reachability, owner-approved contact, localization, actual physical accessibility and cutover rollback remain separate release gates. **No claim of security certification.**
+
+## Next action
+
+If asked to reassess PR #9, pin the requested revision and check the calendar and title corrections there.
 
 ## Revisit when
 

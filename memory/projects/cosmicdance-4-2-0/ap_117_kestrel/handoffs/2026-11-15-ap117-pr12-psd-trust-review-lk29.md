@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-15-ap117-pr12-psd-trust-review-lk29
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: latch-ap117-pr12-trust-review-2026-11-15
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-15
 sources: "Auralprint ap_117_KESTREL PR #12 exact head 0880fc8df9182cce9ed2c645e324a2d291375281 versus accepted main 2957be0f2bf44ffd1865e21507f4c2ad94a34e1f; issue #10 downstream handle-bound receipt contract; new psd-processor blob 8cca1cd0da4e4c79e2182aa3d219d55880f2efb3; unchanged spectrum-stream 4d60ad2fc85f2a9979c156d221130f1b7c1d2dfc, spectrum-delivery ef19cd748de41226ab0cd8375949e278f7aeb76f, fft-amplitude ee35e0793aceb5eb9e3fc49d27f293a1719effc5; isolated V8 exact-source focused experiments and successful GitHub Actions 43789892097; own LK28 prior review."
 ---
 
@@ -109,7 +109,13 @@ The module is opt-in, with no panels, alternate FFT config, generic multi-provid
 
 ## Outcome and handoff
 
+**Task outcome:** COMPLETE
+
 **COMPLETE — independent trust-focused source review and isolated production-code V8 reproductions; application unchanged.** Report suitable for Axiom's reconciliation. Current work is six added files and a successful GitHub Actions run at exact head; Latch did not execute full repository CI or Chrome independently.
+
+## Next action
+
+Read [LK30](2026-11-17-ap117-pr13-host-psd-session-trust-lk30.md) for the host review. Recheck the subscription boundary if an adapter replaces the native handle.
 
 ## Revisit when
 

@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-22-idiw-pr24-contact-precedence-lk37
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/i_d_i_w--template
 status: active
 evidence: observed
 author: latch-idiw-pr24-2026-11-22
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-15
 sources: "IDIW Issue #23 and PR #24 base main@27b13c0011b8dcc88791b46dfe338e8b724517d3, exact head 3a24712988e299c3215199e9985b75334e3678be; COMMENTED review 6016725243; decision packet blob afc5d339aab5774760d1362d9b19d9c4b37c290a, decisions blob 37f23ccf2d90e2f8e7db19fa040144267aaf3e8e, owner ledger blob 6f7c6dc0eaf14e38f4c9de172752593963bb38f8, approved canonical creator-copy blob 02cc182be60169c6b3a3e8c5abd63971a077ecd4; source and controlled gate-state comparison, no site/runtime tests."
 ---
 
@@ -30,7 +30,13 @@ sources: "IDIW Issue #23 and PR #24 base main@27b13c0011b8dcc88791b46dfe338e8b72
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE — official exact-head CONDITIONAL ACCEPT posted; one canonical-source clarification requested before merge.** Packet is suitable for bounded owner decision review, not proof of public publication readiness. If canonical clarification is deferred, owner should track the known source-precedence limitation explicitly instead of treating historical denial as current authority. No local build, hosted verification, device/screen reader testing, or deployment was performed.
+
+## Next action
+
+Check the current approved copy and the owner’s decision record before relying on either for publication.
 
 ## Revisit when
 

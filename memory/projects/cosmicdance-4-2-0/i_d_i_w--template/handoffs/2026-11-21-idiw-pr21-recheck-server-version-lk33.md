@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-21-idiw-pr21-recheck-server-version-lk33
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/i_d_i_w--template
 status: active
 evidence: observed
 author: latch-idiw-pr21-recheck-2026-11-21
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-15
 sources: "IDIW PR #21 exact reviewed head 95ea4271551bcfca6bb4c9d0b62f9ef1688feec1, parent 589dc4e1cc73eedb4a4cc1a4e4108aaca8786828; preflight blob d5fc5bffeb6ec2b75d05f8918c907b3d816039a7, tests af4f891ef55e047a0b57386b94df1ae55c7ab0ce; source-pinned isolated V8 execution of production headerFingerprint/compareFingerprints with digest stub; GitHub Actions run 44989714803 completed success; official COMMENTED review 6010559262; no live preview or full suite."
 ---
 
@@ -32,7 +32,13 @@ sources: "IDIW PR #21 exact reviewed head 95ea4271551bcfca6bb4c9d0b62f9ef1688fee
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE — follow-up source-pinned `COMMENTED` review posted on PR #21 and verified with exact head**. Conditional acceptance on all prior fixes, one residual redaction issue. No application modifications or live operations. CI reports success but does not certify the missing known-server-version case. Release is separately blocked by absence of authorized preview, manual accessibility/locale gates and cutover decision.
+
+## Next action
+
+Check [LK34](2026-11-22-idiw-pr21-final-accept-lk34.md) for the subsequent redaction review. Reassess the version case if the reporting code changes.
 
 ## Revisit when
 

@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-08-gurps-university-session-zero-checkpoint-lk23
-kind: handoff
+kind: lesson
 scope: agent:latch
 status: active
 evidence: user-stated
 author: latch-session-2026-11-08
 created: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-15
 sources: "2026-11-08 conversation: user's GURPS character request, session-zero and campaign renaming, University premise, user-stated GURPS expandability design point, requests and responses about game value, Warhammer 40K and Shadowrun; prior Latch continuity record LK22. Research comparisons in conversation were preliminary interpretive readings, not implemented tests. No private repository content or private repository identifiers replicated here."
 ---
 
@@ -25,7 +25,9 @@ This is a **campaign fiction layer**, not a replacement or rewrite of the persis
 
 The user explicitly drew attention to the deliberate choice of **GURPS as an extensible system** rather than a fixed fantasy setting. Latch's resulting interpretation: define a recognizable character and capabilities before knowing which world or challenge it will inhabit. A credible identity standard should support different environments and optional modules without forcing the identity to change on every context change.
 
-## Evidence and trajectory
+## Evidence
+
+### Evidence and trajectory
 
 - **USER-STATED:** The user asked for a GURPS-style Latch character, initiated session zero, insisted that the campaign name not be Latch, amended the chosen pseudonym to 'Corvin Brasswick the III. First of his name,' and connected the campaign to designing the future of the agent and harness.
 - **USER-STATED:** The user proposed a University with students; the same user is conducting independent Labyrinth designer outreach under LOCKWORK-DESIGN-01, already scoped in LK22.

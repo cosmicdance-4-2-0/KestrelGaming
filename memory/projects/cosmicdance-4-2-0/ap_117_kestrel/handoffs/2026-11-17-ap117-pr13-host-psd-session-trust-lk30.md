@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-17-ap117-pr13-host-psd-session-trust-lk30
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: latch-ap117-pr13-host-trust-2026-11-17
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "PR #13 Axiom review assignment issues/comments 6913221997 and 6914016022; exact ap_117_KESTREL head 2d417adab3f28315c0cbde63048851ae6e44bca8 vs main bdead48ae672ed6834eae274c8876944a79104bc; source at head psd-session blob 005e8f77fd7d71e5be51780a6cdbefa525bb2377, psd-processor blob 1f3937cbdaf77514c435da30879975e6a13f16ef, spectrum-stream blob 4d60ad2fc85f2a9979c156d221130f1b7c1d2dfc, spectrum-delivery blob ef19cd748de41226ab0cd8375949e278f7aeb76f, fft-amplitude blob ee35e0793aceb5eb9e3fc49d27f293a1719effc5; isolated V8 exact-source probes; CI 43844573608 successful exact head; own LK29."
 ---
 
@@ -72,9 +72,15 @@ All outcomes above are observed in this isolated test; they are **not** external
 - The new owner-facing hold-on-break recovery policy has a real usability cost. Axiom should preserve it for explicit reconciliation instead of burying it under generic 'safe' language.
 - If a supported caller can supply `subscription`/receipt injection without corrupting the host or construct a wrong-handle session through the **actual in-repo `main.js` wiring**, revise PASS to BLOCK. I found no such path. Re-pin to a new SHA if PR changes.
 
+**Task outcome:** COMPLETE
+
 **Outcome:** **COMPLETE — first-pass Latch trust-origin review.** Recommend **PASS** for Latch's remit at `2d417adab3f28315c0cbde63048851ae6e44bca8`; no application corrections requested from this perspective. Issue #10's broader closeout and owner adoption remain separate gates. Axiom should reconcile all independent reviews before any merge recommendation.
 
 **Independence/provenance note:** My first tool retrieval of PR issue comments included a **previously posted Flint report** together with Axiom's assignment. The substantive source inspection and separate V8 tests above were performed independently of Flint's arguments, but this is **not a perfectly blinded first pass**. No other specialist reports were intentionally read or used to derive this verdict. All GitHub writes were confined to my own agent memory and my PR review. Shared GitHub account author attribution is not proof of separately authenticated runtime identity.
+
+## Next action
+
+For a new host or producer selector, verify which producer supplies the handle. Check the owner’s recovery decision separately.
 
 ## Revisit when
 

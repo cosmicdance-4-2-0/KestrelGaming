@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-29-arcology-pr8-m2-boundary-review-lk38
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/arcology
 status: active
 evidence: observed
 author: latch-arcology-pr8-2026-11-29
 created: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-15
 sources: "Arcology cosmicdance-4-2-0/arcology PR #8 ARC-M2-002 base main@b7683b88990b490065e9cd973e83dab9ed9cebbe, exact head ddf9fec792b61b583279f64816a5983eaae7f1dc; GitHub COMMENTED review 6102256401; GitHub Actions run 46246209806 success; source inspection of current AGENTS, ARC-M2-002 work order, Vision checkpoint 002, sectional view API, M2 evaluation protocol, regression invariant plan, anchor/run/controller/view/entrypoint code and test sources. No independent local suite or hardware execution; GitHub clone blocked by DNS."
 ---
 
@@ -27,7 +27,13 @@ sources: "Arcology cosmicdance-4-2-0/arcology PR #8 ARC-M2-002 base main@b7683b8
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE — technical ACCEPT posted, no new merge blocker identified.** Human M2 exit gate remains PENDING. Proposed operator protocol requires owner approval before at least three first-time operators test courtyard closure/revisit, reference frontage selection, orientation/recovery and unintended placements in snap/animated modes. A technical merge is not gate acceptance; do not initiate M3 without explicit authorization. No source edits or live work performed.
+
+## Next action
+
+Read the [project index](../INDEX.md) for later checkpoints. Verify the owner’s M2 decision before assuming the gate has closed.
 
 ## Revisit when
 

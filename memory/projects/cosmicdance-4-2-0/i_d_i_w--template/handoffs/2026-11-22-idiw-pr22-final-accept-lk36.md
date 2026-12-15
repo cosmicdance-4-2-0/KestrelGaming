@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-22-idiw-pr22-final-accept-lk36
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/i_d_i_w--template
 status: active
 evidence: observed
 author: latch-idiw-pr22-recheck-2026-11-22
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-15
 sources: "IDIW PR #22, base main@5d59a8efdd99012e8c08a73d35213ff41180a71c, reviewed exact head 73978a0a19b4686330f6295e4344137fd65db745; predecessor LK35 789dc0d67910b22b3d3fea5d5e7a819467a0a36e; official COMMENTED review 6014451807; verifier blob 24ed6a779b5e55421ce97027f2edf8541bd3c5c6, writer blob d52a8316c6555127778245f714e9e920e6e5890b, artifact helpers blob 8b22eee3209f6e3b3e3c13892b8fd26d636ae0f5; CI 45066862191 completed/success; exact-function V8 checks using mock filesystem and native Node 22 temporary symlink path tests."
 ---
 
@@ -35,7 +35,13 @@ Scope: read-only PR inspection and publication of an independent review; no appl
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE: exact-head independent technical ACCEPT posted.** Prior LK35 HOLD MERGE no longer applies at `73978a0`; no remaining bounded publication/evidence/file-output merge blocker identified. Reviewer submitted `COMMENTED`, **not** a GitHub APPROVE/merge operation. CI success is author/test-harness evidence, not independent full-suite reproduction. No release certification or real host outage/validation claim.
+
+## Next action
+
+If the output or evidence policy changes, repeat the affected checks. Verify the owner’s release decision separately.
 
 ## Revisit when
 

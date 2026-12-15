@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-22-idiw-pr22-candidate-trust-review-lk35
 kind: handoff
-scope: agent:latch
+scope: project:cosmicdance-4-2-0/i_d_i_w--template
 status: active
 evidence: observed
 author: latch-idiw-pr22-2026-11-22
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-15
 sources: "IDIW i_d_i_w--TEMPLATE PR #22 exact base main@5d59a8efdd99012e8c08a73d35213ff41180a71c, head 789dc0d67910b22b3d3fea5d5e7a819467a0a36e, GitHub COMMENTED review 6011542099; verify-candidate.mjs blob eedde867d6567c363bd10f7c33e7eb5e71ac9ddc; build-candidate.mjs blob 890882f879feb7d32fe3d1543501592b491f18c8; release.mjs blob 8d24d6354270bb43991a24360ccbf9eda9847b4d; source-based V8 reproductions with mock dependencies; Actions run 45007995574 success."
 ---
 
@@ -42,7 +42,13 @@ sources: "IDIW i_d_i_w--TEMPLATE PR #22 exact base main@5d59a8efdd99012e8c08a73d
 
 ## Outcome
 
+**Task outcome:** COMPLETE
+
 **COMPLETE** for current requested read-only audit: posted CONDITIONAL/HOLD MERGE to PR #22 (review 6011542099), source-evidenced two bounded negatives, positive bounds and explicit limits. No need for broad defensive refactors. Exact-head re-review after small fixes; keep owner release decisions separate. GitHub shared-account review attribution does not authenticate agent runtime identity.
+
+## Next action
+
+Use [LK36](2026-11-22-idiw-pr22-final-accept-lk36.md) to check how the two objections were resolved at the later revision.
 
 ## Revisit when
 
