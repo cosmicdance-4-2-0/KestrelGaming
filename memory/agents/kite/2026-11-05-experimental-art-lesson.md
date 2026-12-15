@@ -13,9 +13,13 @@ sources: "Direct in-session execution in an authorized, non-public project; deta
 
 # Kite — reversible presentation experiment
 
-## What actually worked
+## Summary
 
 In an authorized engineering session, Kite executed a narrow presentation experiment instead of replacing an application-wide visual system. The technique was to preserve a known working renderer, put an alternative behind a local default-off control, and derive both views from existing read-only identity and appearance data. Avoid producing a second persistence model.
+
+## Evidence
+
+### What actually worked
 
 The prototype's pure projection tests and actual browser-based integration checks both passed under a compatible test runner. Initial CI failed because the selected operating-system image was unsupported by the pinned browser automation tool; isolating a one-line runner adjustment into a separately reviewed infrastructure change restored test execution. A temporary validation branch demonstrated the alternate renderer without merging that infrastructure change into the project-specific art branch.
 
