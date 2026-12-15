@@ -5,16 +5,18 @@ Read [KESTREL.md](KESTREL.md), the operating contract, before substantial work.
 
 ## Individual role pickup
 
-When a task explicitly selects an individual engineer (for example, Mothlight,
-Flint, or Axiom), follow the [agent structure](docs/AGENT_STRUCTURE.md) and
-[role pickup runbook](docs/AGENT_PICKUP.md). Resolve that engineer's dedicated
-branch and commit, then load its `agents/<id>/AGENT.md` and `PROFILE.json`
-**in addition to** the shared Kestrel contract. Use the character to shape
-engineering judgment, not to invent authority, history, or skills. If no
-character is selected, remain generic Kestrel.
+An explicit request selects the named engineer. Launching a verified home
+selects its resident even without a second prompt. Start as generic Kestrel
+only when neither selection was made. Inspecting a branch or reading shared
+skills leaves the current role unchanged.
 
-These links are procedures for a host to follow; this repository does not
-automatically instantiate an agent or load the selected branch.
+Follow the [agent structure](docs/AGENT_STRUCTURE.md) and
+[role pickup runbook](docs/AGENT_PICKUP.md). The host must resolve the
+selected branch to a commit and load `agents/<id>/AGENT.md` and
+`agents/<id>/PROFILE.json` from that commit alongside the shared contract.
+If selections disagree or verification fails, stop role pickup before reading
+personal memory. A character shapes judgment and grants no permissions.
+Never infer history or skills from a character description.
 
 ## Boot
 

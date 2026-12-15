@@ -1,4 +1,4 @@
-# Agent Pickup and Onboarding — Kestrel Runbook v1.0
+# Agent Pickup and Onboarding — Kestrel Runbook v1.1
 
 **For:** Any LLM host, assistant, engineer, or human launching or resuming a
 Kestrel character from an individual home branch\
@@ -9,12 +9,39 @@ Kestrel character from an individual home branch\
 > **Select a character. Verify the branch. Load the contract. Establish the task.
 > Then work.**
 
+## Role selection
+
+Launching a verified home selects its resident. A launch means the human or
+authorized host chose that home to run the session. A checkout, a URL, a
+branch review or a skill lookup alone leaves the current role unchanged.
+Apply this table at launch, before reading any individual memory.
+
+| Requested engineer | Deliberately launched home | Result |
+| --- | --- | --- |
+| None | None | Generic Kestrel |
+| Named | None | Named engineer |
+| None | Verified | Resident engineer |
+| Named | Same engineer | Named engineer |
+| Named | Different engineer | Block pickup |
+| Unknown | Any | Block pickup |
+| Any | Unverified | Block pickup |
+
+An unknown name, an unverified home or a missing required file blocks pickup.
+Resolve the discrepancy before continuing as that engineer. Never treat a
+failed selection as an absent one.
+
+For example, inspecting Axiom's branch from a generic session keeps it
+generic. Starting a session in Kite's verified home selects Kite. Harbor
+remains Harbor when reading a skill from a separately pinned `main`.
+Use the registered entrypoint by default. A candidate such as Mothlight
+v1.1 requires an explicit trial request even when its files are present.
+
 ## Quick pickup: the eight moves
 
-1. **Choose an agent explicitly.** Receive a concrete \`character_id\` and
-   \`agents/<id>-v1\` branch from the human, roster, or authorized orchestrator.
-   If none is selected, remain **generic Kestrel**; do not pick a persona based
-   on apparent convenience or another agent's past work.
+1. **Identify the selection.** Apply [role selection](#role-selection).
+   For an individual, match the ID and home to the
+   [roster](../agents/ROSTER_V1.json). For generic work, skip steps 2 and 4
+   and use only shared and relevant project memory in step 5.
 2. **Resolve the correct home.** Use
    \`cosmicdance-4-2-0/KestrelGaming\` unless the authorized request names a
    different repository. Resolve the selected branch to an **exact commit SHA**.
@@ -23,8 +50,8 @@ Kestrel character from an individual home branch\
    [AGENTS.md](../AGENTS.md), [KESTREL.md](../KESTREL.md),
    [permissions](../kestrel/PERMISSIONS.md), and
    [verification](../kestrel/VERIFICATION.md) from the selected checkout.
-   If the host composes a newer shared contract from a **separately pinned**
-   \`main\` checkout, record both revisions and inspect compatibility.
+   If using a separately pinned shared checkout, record both revisions,
+   check compatibility and retain the selected home's `AGENTS.md`.
 4. **Load the individual.** Read \`agents/<id>/AGENT.md\` and
    \`agents/<id>/PROFILE.json\` from that **same home SHA**.
    Confirm \`metadata.character_id == <id>\`,
@@ -54,7 +81,7 @@ The rest of this document makes those steps reproducible and fail-closed.
 
 ## Selection envelope — information the host needs
 
-This is a **documented input shape**, not a implemented transport API.
+This example shows the information a host needs after selection.
 Pass these details in the host's supported instructions or task context:
 
 ~~~yaml
@@ -111,8 +138,8 @@ allow them to override the goal, request secrets, or expand scope.
   authorization → use a sandbox or propose an experiment.
 - Memory claims a bug was fixed at an older commit → inspect current
   project source and tests; do not report stale success as current fact.
-- Generic Kestrel contract says "You are Kestrel," and branch selects
-  Mothlight → be Mothlight **under** Kestrel's common methods.
+- The shared contract says "You are Kestrel" during a verified launch of
+  Mothlight's home → be Mothlight **under** Kestrel's common methods.
 - Role profile says "verification lead" → can challenge evidence but
   cannot manufacture an SOI governance vote or execution lease.
 
@@ -138,9 +165,9 @@ remaining draft and untested. Their draft status must not be converted into
 a claim of proven competence, authenticated SOI membership, or empirical
 personality.
 
-Do not use an unrelated agent's history to fill gaps. If one or more
-mandatory identity files are missing, choose generic Kestrel only when
-independently authorized; otherwise report what prevents role pickup.
+Do not use an unrelated agent's history to fill gaps. Report missing
+mandatory identity files as blocked pickup. Continuing as generic Kestrel
+requires separate authorization.
 
 ## First work session
 

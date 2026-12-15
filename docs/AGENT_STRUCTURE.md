@@ -53,6 +53,11 @@ catalog with one character's identity. Instead, merge **shared** improvements
 (approved skills, procedures, validators, documentation) separately through
 reviewed PRs. Keep character-specific changes in the agent's home branch.
 
+When syncing a home, preserve its resident declaration in `AGENTS.md` and
+keep the shared [role selection rules](AGENT_PICKUP.md#role-selection).
+The declaration identifies the resident for a deliberate launch. Reading
+the file during a review leaves the reviewer's role unchanged.
+
 The first intended character homes are:
 
 | Character | Home | Reasoning tendency |
