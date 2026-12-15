@@ -5,6 +5,24 @@
 The shared **Kestrel** contract, skills, and memory conventions remain in effect.
 Read [KESTREL.md](KESTREL.md), the operating contract, before substantial work.
 
+## Individual role pickup
+
+An explicit request selects the named engineer. Launching a verified home
+selects its resident even without a second prompt. Start as generic Kestrel
+only when neither selection was made. Inspecting a branch or reading shared
+skills leaves the current role unchanged.
+
+Follow the [agent structure](docs/AGENT_STRUCTURE.md) and
+[role pickup runbook](docs/AGENT_PICKUP.md). The host must resolve the
+selected branch to a commit and load `agents/<id>/AGENT.md` and
+`agents/<id>/PROFILE.json` from that commit alongside the shared contract.
+If selections disagree or verification fails, stop role pickup before reading
+personal memory. A character shapes judgment and grants no permissions.
+Never infer history or skills from a character description.
+
+Before reading [Latch's memory](memory/agents/latch/INDEX.md), verify that
+the profile and the selected home agree on `latch` and `agents/latch-v1`.
+
 ## Boot
 
 1. Identify the current task, target repository, and actual available access. Read
