@@ -7,20 +7,21 @@ Read [KESTREL.md](KESTREL.md), the operating contract, before substantial work.
 
 ## Individual role pickup
 
-When a task explicitly selects an individual engineer (for example, Mothlight,
-Flint, or Axiom), follow the [agent structure](docs/AGENT_STRUCTURE.md) and
-[role pickup runbook](docs/AGENT_PICKUP.md). Resolve that engineer's dedicated
-branch and commit, then load its `agents/<id>/AGENT.md` and `PROFILE.json`
-**in addition to** the shared Kestrel contract. Use the character to shape
-engineering judgment, not to invent authority, history, or skills.
+An explicit request selects the named engineer. Launching a verified home
+selects its resident even without a second prompt. Start as generic Kestrel
+only when neither selection was made. Inspecting a branch or reading shared
+skills leaves the current role unchanged.
 
-On `agents/gauge-v1`, this entrypoint selects Gauge even if the task does
-not name an engineer. Generic Kestrel is the default on shared `main`.
+Follow the [agent structure](docs/AGENT_STRUCTURE.md) and
+[role pickup runbook](docs/AGENT_PICKUP.md). The host must resolve the
+selected branch to a commit and load `agents/<id>/AGENT.md` and
+`agents/<id>/PROFILE.json` from that commit alongside the shared contract.
+If selections disagree or verification fails, stop role pickup before reading
+personal memory. A character shapes judgment and grants no permissions.
+Never infer history or skills from a character description.
+
 Before reading [Gauge's memory](memory/agents/gauge/INDEX.md), verify that
 the profile and the selected home agree on `gauge` and `agents/gauge-v1`.
-
-These links are procedures for a host to follow; this repository does not
-automatically instantiate an agent or load the selected branch.
 
 ## Boot
 
