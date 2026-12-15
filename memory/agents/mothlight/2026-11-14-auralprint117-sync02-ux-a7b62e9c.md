@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-14-auralprint117-sync02-ux-a7b62e9c
-kind: handoff
+kind: lesson
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-15
 sources: "Axiom AP117 Team Synchronization 02 user-supplied handoff prepared 2026-11-07; ap_117_KESTREL main@0531e734a2ece59cd877ea8659069efee2e0a905; Mothlight issue #8 independent comment 6889909855; KestrelGaming agents/mothlight-v1@458ec8603f31b6436af70da03900fb25b442e6d8."
 ---
 

@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-gate3-inference-amendments-64acb321
-kind: handoff
+kind: decision
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-15
 sources: "Stage Fright source main 16414b1d59a04b9f14164dc9ba05956dbf0db5f9 / 0.0.2.6/SF-0006; draft PR #23 branch design docs at 70c47cec17404288fe1e3409334d380c41e57044; explicit four-item owner requested refinement; SF-0007 candidate change record."
 ---
 
 # Stage Fright — Gate 3 inferential guardrails amended in PR #23
+
+## Summary
+
+Historical record of four owner-requested inference guardrails and their draft protocol integration, not evidence of a participant trial.
 
 ## State
 
@@ -39,6 +43,14 @@ Extra negative checks T3-17..20 cover no-action/posthoc reconstruction, too-late
 Focused owner/design review of altered inference classes, possible marker reactivity, the C/D authoring feasibility boundary, and the updated negative matrix. Then approve/revise Gate 3 distinctly from PR merge; preserve Stage 0 Gate 4 closeout and later participant trials as separate work.
 
 **Authorial perspective:** Mothlight — The Invisible Stagehand.
+
+## Evidence
+
+The source-pinned PR #23 protocol, change record and check status are documented above; the twenty paper checks were not executed.
+
+## Revisit when
+
+Recheck the later masking follow-up and the actual adopted protocol before relying on these historical draft amendments.
 
 ## Superseded by
 

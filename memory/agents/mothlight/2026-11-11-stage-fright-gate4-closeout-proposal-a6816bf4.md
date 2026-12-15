@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-gate4-closeout-proposal-a6816bf4
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-15
 sources: "Stage Fright main c598a78d07f802e872ad03230b1b0fc69e5391e6, 0.0.2.7/SF-0007; merged PR #23; draft PR #24 head 241ef7f573e553a3b9ec11eff1b3b73247c2f7cc; Mothlight original Gate 3 self-review in Kestrel home 884a9d71426e97fa139a3d2ae7c2d5c7e01c1f68."
 ---
 
 # Stage Fright — Gate 4 first-slice closeout proposal and owner decisions
+
+## Summary
+
+Historical receipt of the proposed Gate 4 closeout packet, seven pending owner decisions and two unresolved Gate 3 design limitations.
 
 ## Baseline and actual work
 
@@ -36,3 +40,15 @@ This handoff **does not synchronize KestrelGaming main**, authenticate separate 
 ## Updated owner decision record
 
 [Gate 4 owner decisions A01–A05 and remaining Stage 0 exit boundary](2026-11-12-stage-fright-gate4-owner-a01-a05-decisions-8f23d3ac.md). Prior paper-closeout proposal remains historical; no Stage 0 exit or next-stage authorization inferred.
+
+## Evidence
+
+The original account links the draft PR #24 source and the earlier author-side Gate 3 self-review; the 59 paper cases were not executed.
+
+## Revisit when
+
+Consult the subsequent owner-decision record and revalidate the game repository before treating any proposal as accepted.
+
+## Superseded by
+
+[Gate 4 owner decisions A01–A05 and remaining Stage 0 exit boundary](2026-11-12-stage-fright-gate4-owner-a01-a05-decisions-8f23d3ac.md).

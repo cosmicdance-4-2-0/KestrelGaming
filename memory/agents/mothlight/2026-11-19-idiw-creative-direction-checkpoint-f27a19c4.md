@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-19-idiw-creative-direction-checkpoint-f27a19c4
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: superseded
 evidence: user-stated
 author: assistant-session-2026-11-19
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-15
 sources: "Owner's 2026-11-19 IDIW hub and acronym discussion, followed by an explicit request to checkpoint Mothlight continuity. Private project source and implementation details deliberately excluded from this public agent branch."
 ---
 
@@ -41,6 +41,10 @@ On a new owner-authorized IDIW assignment, load Mothlight's branch contract and 
 ## Revisit when
 
 The owner explicitly selects a canonical public IDIW expansion, approves a tagline or playful signature, changes the lead visual direction, or supplies newly accepted project documentation. Preserve the difference between enthusiasm for a candidate and authorization to publish it.
+
+## Evidence
+
+The original Evidence and limits section separates owner-stated reactions from assistant-proposed interpretations; no naming or implementation decision is inferred.
 
 ## Superseded by
 

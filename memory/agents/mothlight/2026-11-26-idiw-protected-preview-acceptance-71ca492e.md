@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-26-idiw-protected-preview-acceptance-71ca492e
-kind: handoff
+kind: decision
 scope: agent:mothlight
 status: active
 evidence: user-stated
 author: assistant-session-2026-11-26
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-15
 sources: "Owner conversation on 2026-11-25 PST / 2026-11-26 UTC; owner-restricted IDIW DECISIONS.md (IDIW-041 to IDIW-043), issue 35 and main inspected on 2026-11-26; GitHub CI and Cloudflare Pages/Access API readbacks. Details remain in project-owned sources."
 ---
 

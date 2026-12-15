@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-pr21-override-and-ven-followup-7c19b02a
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-15
 sources: "Stage Fright main 661100234d7e52de9dbca98032353db05fbcf91c (SF-0005); PR #21 merged by owner override; failed R0 browser-smoke runner logs 43039250430 and 43039240630; owner-relayed Ven follow-up; new draft PR #22 head 74f52ef4d0580b7082fdc8b3b8daa7d721f93eeb."
 ---
 
 # Stage Fright — SF-0005 merged by executive override; Ven nonblocking PR #22 correction
+
+## Summary
+
+Historical receipt of the owner-authorized PR #21 merge despite failed browser-smoke setup and the draft Ven follow-up correction.
 
 ## Verified production state
 
@@ -40,6 +44,14 @@ The owner relayed that the independent VeNerVRA agent passed revised PR #21 but 
 **Revisit:** check PR #22 final CI and status, then any accepted merge; preserve this source-pinned owner override and Ven attribution; proceed with Stage 0 Gate 3 protocol only on new explicit task. Do not synchronize KestrelGaming main into the individual agent branch as part of Stage Fright design documentation.
 
 **Authorial perspective:** Mothlight — The Invisible Stagehand; shared GitHub account does not certify a distinct model session.
+
+## Evidence
+
+The original Evidence and limits section preserves merge, failed runner and draft PR links; browser testing did not pass.
+
+## Revisit when
+
+Follow the superseding Gate 3 record for the later PR #22 merge; retain the original owner override and failure provenance.
 
 ## Superseded by
 

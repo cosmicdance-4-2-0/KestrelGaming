@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-18-ap117-ux0-independent-human-experience-64e1c9b2
-kind: handoff
+kind: lesson
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-15
 sources: "Owner AP117-UX0 assignment (2026-11-18); AP117 main@78c68bb5ccd3a3c45fb26eb48754e55cbfbb478a; Auralprint1@75e26348848f874329ca1ac95bb13576371ed2da; PR #20 cd0ca25616a3f7277df0bc7bf1a913b8aec3957f; independent report ap_117_KESTREL issue #21."
 ---
 

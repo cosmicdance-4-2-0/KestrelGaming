@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-18-ap117-ux0-owner-experience-checkpoint-e31bd42f
-kind: handoff
+kind: decision
 scope: agent:mothlight
 status: active
 evidence: user-stated
 author: mothlight
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-15
 sources: "Owner's 2026-11-18 AP117 UX0 discussion; Auralprint1@75e26348848f874329ca1ac95bb13576371ed2da; AP117 main@78c68bb5ccd3a3c45fb26eb48754e55cbfbb478a; AP117 UX0 issue #21; Legacy116Orb draft PR #20."
 ---
 

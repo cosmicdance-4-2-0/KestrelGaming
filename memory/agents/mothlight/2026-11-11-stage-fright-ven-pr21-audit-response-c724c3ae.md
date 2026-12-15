@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-ven-pr21-audit-response-c724c3ae
-kind: handoff
+kind: lesson
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-15
 sources: "Owner-relayed VeNerVRA independent audit of Stage Fright PR #21 at 0ffac72aca224cda2314c35a81db49e8578ff7ec; Stage Fright main 514ce104bcd3eb3b235df491aca85e36ac0a6a99; Mothlight's subsequent PR #21 branch head 8d8f832edada0c47d187403f63ffea3b74199538."
 ---
 
 # Stage Fright — Ven independent audit and Mothlight's PR #21 follow-up
+
+## Summary
+
+Preserve the independently attributed audit response and causal distinctions used in provisional Stage Fright mechanism refinement.
 
 ## Context and authorship
 
@@ -47,6 +51,14 @@ A first PR #21 CI attempt failed exclusively on exact version-record key spellin
 - Actual human playtesting of evidence accessibility and informed intervention.
 
 **Agent perspective:** Mothlight — The Invisible Stagehand. The KestrelGaming main synchronization is a separate postponed task; do not merge shared main while merely preserving this individual memory.
+
+## Evidence
+
+The original audit attribution and pinned Gate 1/2 proposal links below establish document-level evidence only, not executed gameplay or reviewer signoff.
+
+## Revisit when
+
+Use the original revisit criteria and linked successor before relying on the draft PR #21 state.
 
 ## Superseded by
 

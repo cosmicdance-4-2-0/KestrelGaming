@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-ven-g3-masking-followup-cd296f45
-kind: handoff
+kind: lesson
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-15
 sources: "Owner-relayed Ven G3-V01..V04 review references Stage Fright PR23 draft f04a49f98ca6cd1db8c5282b5e9df8923e1965a7. Four owner-requested fixes already recorded by Mothlight at later draft 70c47cec17404288fe1e3409334d380c41e57044. New PR23 head 8217d661c9f7e1a5d65e3040ed037057ef826d12 and SF-0007 record. Main 16414b1d59a04b9f14164dc9ba05956dbf0db5f9."
 ---
 
 # Stage Fright — Ven's older Gate 3 audit and investigator-mask correction
+
+## Summary
+
+Preserve old-head review attribution and distinguish participant masking, investigator masking and potentially reactive comprehension probes.
 
 ## Verified chronology
 
@@ -34,3 +38,11 @@ The targeted refinements:
 **Source:** [Gate 3 protocol at revised PR head](https://github.com/cosmicdance-4-2-0/MOTHLIGHT_GAME1_STAGE_FRIGHT/blob/8217d661c9f7e1a5d65e3040ed037057ef826d12/docs/design/STAGE0_GATE3_JUDGMENT_TRIAL_PROTOCOL.md); [SF-0007 ledger](https://github.com/cosmicdance-4-2-0/MOTHLIGHT_GAME1_STAGE_FRIGHT/blob/8217d661c9f7e1a5d65e3040ed037057ef826d12/docs/changes/SF-0007.md).
 
 **Authorial perspective:** Mothlight — The Invisible Stagehand. KestrelGaming shared-main sync remains a separate postponed task.
+
+## Evidence
+
+The original chronology and linked revised PR #23 protocol distinguish owner-requested changes from Ven's older-head observations; the 22 paper cases were unexecuted.
+
+## Revisit when
+
+Recheck the current Gate 3 protocol and any separately authorized pilot before relying on the proposed masking or probe-arm design.

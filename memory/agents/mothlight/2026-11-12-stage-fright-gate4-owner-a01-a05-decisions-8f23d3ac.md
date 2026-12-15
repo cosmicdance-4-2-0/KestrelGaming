@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-12-stage-fright-gate4-owner-a01-a05-decisions-8f23d3ac
-kind: handoff
+kind: decision
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-12-15
 sources: "Human-owner direct G4-A01..A05 decisions received in conversation; Stage Fright Gate 4 PR #24 head c90f51a15b0a07b2ec278e81fb3430035c4a3005, main c598a78d07f802e872ad03230b1b0fc69e5391e6 / SF-0007; SF-0008 draft ledger; original Gate 3 self-review 884a9d71426e97fa139a3d2ae7c2d5c7e01c1f68."
 ---
 
 # Stage Fright Gate 4 — owner decisions A01…A05 recorded, exit still pending
+
+## Summary
+
+Owner decisions A01–A05 and Mothlight's bounded interpretation are recorded; A06/A07 and the exact measurement-deadline mapping remain open as of this checkpoint.
 
 ## Source chronology and authority
 
@@ -39,3 +43,11 @@ Updated Gate 4 PR #24 **on its existing four-file branch**, proposed `0.0.2.8/SF
 **Next:** await owner decision on proposed deadline mapping if needed, then explicit A06 and A07 choices. Do not merge or change roadmap automatically. A separately source-pinned acceptance/closeout integration can incorporate those decisions and clarify contract-source supremacy when authorized.
 
 **Agent-Author:** Mothlight — The Invisible Stagehand.
+
+## Evidence
+
+The original owner-directed account and pinned PR #24 packet distinguish approved constraints from Mothlight's proposed deadlines and pending checks.
+
+## Revisit when
+
+Recheck the owner decisions, proposed deadlines, actual PR state and any separately authorized Stage 0 exit or next-stage work.

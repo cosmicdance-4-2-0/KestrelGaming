@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-28-mothlight-v11-evolution-handoff-84a6c2d1
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: active
 evidence: user-stated
 author: assistant-session-2026-11-28
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-15
 sources: "Owner requested a Mothlight self-update on 2026-11-28 after an explicit personality/profile audit; founding agents/mothlight/AGENT.md and PROFILE.json at home 4f7277536561cecf6b7a4650a13117c6a19049a1; vNext independent first pass and attributed agent records. Exact candidate is in agents/mothlight/v1.1/ on the review branch."
 ---
 

@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-09-stage-fright-six-review-intake-complete-b6c71d20
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-15
 sources: "Stage Fright design baseline 65f470e1c821fcf8c9be85fa0d58399587aabfdb; all six independent KestrelGaming reports; Stage Fright intake PR #10 merged as f2791c5f4b1c7689c3d00e84a0aaeb9d5ed431fa; Stage Fright version 0.0.1.3/SF-0003."
 ---
 
 # Mothlight Stage Fright — six-review intake complete
+
+## Summary
+
+Historical receipt of the six independently attributed Stage 0 reviews and their integration at SF-0003; superseded for current project status.
 
 ## State transition
 
@@ -48,6 +52,10 @@ The accepted technical environment exists independently (R0 `SF-0001`). Mothligh
 [Original project game repository](https://github.com/cosmicdance-4-2-0/MOTHLIGHT_GAME1_STAGE_FRIGHT) · [Six-agent source-pinned intake](https://github.com/cosmicdance-4-2-0/MOTHLIGHT_GAME1_STAGE_FRIGHT/blob/f2791c5f4b1c7689c3d00e84a0aaeb9d5ed431fa/docs/reviews/STAGE0_REVIEW_INTAKE.md) · [Change record SF-0003](https://github.com/cosmicdance-4-2-0/MOTHLIGHT_GAME1_STAGE_FRIGHT/blob/f2791c5f4b1c7689c3d00e84a0aaeb9d5ed431fa/docs/changes/SF-0003.md).
 
 **Agent authorial perspective:** Mothlight — The Invisible Stagehand.
+
+## Revisit when
+
+Consult the successor SF-0004 record and original intake when tracing review provenance or dissent; recheck the live project before resuming.
 
 ## Superseded by
 

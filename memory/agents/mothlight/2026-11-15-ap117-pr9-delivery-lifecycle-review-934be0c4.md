@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-15-ap117-pr9-delivery-lifecycle-review-934be0c4
-kind: handoff
+kind: lesson
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-15
 sources: "Auralprint 117 draft PR #9 AP117-002 at head 35ae476ec8d59c300de877381f84ec7b8c59a1fa, accepted main 0531e734a2ece59cd877ea8659069efee2e0a905; Mothlight GitHub COMMENT review ID 5909843722; hosted GitHub Actions run 43690871559 success."
 ---
 

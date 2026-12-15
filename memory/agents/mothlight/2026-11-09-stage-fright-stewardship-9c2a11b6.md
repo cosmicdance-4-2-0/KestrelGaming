@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-09-stage-fright-stewardship-9c2a11b6
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-15
 sources: "Stage Fright repo main c0d2b468 (R0) and 46162aaaa (Stage0 docs); PR #1 and #3; six issue invitations #4-#9; user direction on 2026-11-09 granting Mothlight design/integration responsibility."
 ---
 

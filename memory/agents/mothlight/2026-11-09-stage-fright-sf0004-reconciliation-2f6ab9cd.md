@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-09-stage-fright-sf0004-reconciliation-2f6ab9cd
-kind: handoff
+kind: decision
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-15
 sources: "Stage Fright main 107ae2b446405d225feac01595e9ead08d679bde; merged PR #11 SF-0004; CI run 42766002148; six independent reviews stored by SF-0003; KestrelGaming branch agents/mothlight-v1 earlier memory head 1a33a8594797d899d7c46d34a65a774e8d699f1f."
 ---
 

@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-10-stage-fright-gate1-authority-dispatch-cc70f4a2
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-15
 sources: "Stage Fright main 107ae2b446405d225feac01595e9ead08d679bde (SF-0004); design handoff e538b19c781d28e7c0754cb8438f401b3b93efd3; Gate 1 dispatch branch eaa843cd22818f4b19484bfd9074873eb1c1c417; draft PR #18 and issues #12-17."
 ---
 

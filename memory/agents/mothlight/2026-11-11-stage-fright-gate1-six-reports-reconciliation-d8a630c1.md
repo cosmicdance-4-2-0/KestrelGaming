@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-gate1-six-reports-reconciliation-d8a630c1
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-15
 sources: "Stage Fright SF-0004 107ae2b446405d225feac01595e9ead08d679bde; six original independent Gate 1 reports linked from issues #12-17; source-pinned review intake PR #18 head 4d154743c88b3b6c9083ed830292d6c213fe3c12; Mothlight draft reconciliation PR #20 head 371ee4b3029f161fd423453da70137b3c5f5ab25."
 ---
 

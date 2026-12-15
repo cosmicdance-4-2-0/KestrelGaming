@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-15-auralprint117-pr12-psd-consumer-review-f28c09a1
-kind: handoff
+kind: lesson
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-15
 sources: "AP117-003 PR12 exact head 0880fc8df9182cce9ed2c645e324a2d291375281 vs accepted main 2957be0f2bf44ffd1865e21507f4c2ad94a34e1f; Mothlight GitHub COMMENT review 5915869007; CI workflow 43789892097 success. Axiom dispatch issue comment 6907662478. Own prior PR9 review 5909843722."
 ---
 
 # AP117-003 — Mothlight PR #12 PSD consumer-status review
+
+## Summary
+
+Independent source-only status review of the PSD consumer; distinguish producer end, consumer drain, historical eligibility and actual presentation.
 
 ## Work and verdict
 
@@ -34,3 +38,11 @@ Reviewed [draft AP117-003 PR #12](https://github.com/cosmicdance-4-2-0/ap_117_KE
 When Axiom reconciles the six independent reviews or the first PSD panel/instrument status model is designed, verify the then-current head, preserve owner approval for schema, and require an explicit renderer last-painted receipt distinct from PSD derivation frontier. Resource work admission issue belongs to its own specialty review and Issue #11 before claiming broadly configurable real-time performance.
 
 **Authorial perspective:** Mothlight — The Invisible Stagehand.
+
+## Evidence
+
+The original work, findings and test provenance below identify the exact PR head, review and hosted CI; no independent Node or browser execution was claimed.
+
+## Revisit when
+
+Use the original future triggers; inspect the current consumer and presentation contracts before applying this historical review.

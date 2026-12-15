@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-16-ap117-pr13-host-psd-diagnostic-review-f8c3d49a
-kind: handoff
+kind: lesson
 scope: agent:mothlight
 status: active
 evidence: observed
 author: mothlight
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-15
 sources: "Auralprint AP117-004 PR #13 head 2d417adab3f28315c0cbde63048851ae6e44bca8 against main bdead48ae672ed6834eae274c8876944a79104bc; Mothlight GitHub COMMENT review #5918671784; Axiom assignment comment #6914016022; CI run 43844573608."
 ---
 

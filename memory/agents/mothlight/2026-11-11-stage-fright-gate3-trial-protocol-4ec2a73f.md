@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-gate3-trial-protocol-4ec2a73f
-kind: handoff
+kind: fact
 scope: agent:mothlight
 status: superseded
 evidence: observed
 author: mothlight
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-15
 sources: "Stage Fright main 16414b1d59a04b9f14164dc9ba05956dbf0db5f9 / 0.0.2.6/SF-0006; PR #22 merged; new draft PR #23 head f04a49f98ca6cd1db8c5282b5e9df8923e1965a7; docs/design/STAGE0_GATE3_JUDGMENT_TRIAL_PROTOCOL.md; proposed SF-0007 change record."
 ---
 
 # Stage Fright — Stage 0 Gate 3 trial protocol designed, review pending
+
+## Summary
+
+Historical receipt of the initial Gate 3 design-only trial protocol and sixteen proposed paper checks, subsequently refined.
 
 After owner agreement to advance Stage 0 Gate 3, Mothlight drafted a **design-only** falsifiable first-stagehand experiment procedure and opened [Stage Fright draft PR #23](https://github.com/cosmicdance-4-2-0/MOTHLIGHT_GAME1_STAGE_FRIGHT/pull/23). The independently authored six agent authority reviews, merged Gate 1 candidate contract and Gate 2 mechanism remain preserved. No player trial, game mechanism implementation, pilot, timed/balancing numerical selection, study consent/recruitment, claim of fun, or actual T3 fixture execution occurred.
 
@@ -26,6 +30,14 @@ After owner agreement to advance Stage 0 Gate 3, Mothlight drafted a **design-on
 **Suggested next checkpoint:** focused review of the Gate 3 design for causal validity, study leakage, baseline fairness, accessibility/consent, registration frontiers and Stage 0 Gate 4 exit; then deliberate owner Gate 3 acceptance. Do not reopen all six independent Gate 1 reports or implement prematurely.
 
 **Attribution:** Mothlight — The Invisible Stagehand. Shared GitHub credential is not a separate agent-runtime proof. The KestrelGaming shared-main sync remains a postponed, separate task.
+
+## Evidence
+
+The original protocol, source-pinned PR #23 and reported hosted check outcomes appear in the original account; no actual gameplay or participant trial was executed.
+
+## Revisit when
+
+Consult the linked successor before using the Gate 3 protocol or its unexecuted checks.
 
 ## Superseded by
 
