@@ -7,7 +7,7 @@ status: draft
 evidence: observed
 author: chatgpt-gauge-session
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-14
 sources: "Owner requested PR12 exact-head corrective review; prior reviewed 0880fc8df9182cce9ed2c645e324a2d291375281; corrected application head 2acfeb9daf3b5714424455afc64bcffd237c23d7, accepted main 2957be0f2bf44ffd1865e21507f4c2ad94a34e1f; GitHub diff, actual source-executed V8 original functions on both SHAs, direct-DTF and weighted Parseval oracle, CI exact-head run 43824257458, Gauge prior R08 at 65f184c909f9fe2674cd7d2ff1e23d6d92f2bcce. Review-only."
 ---
 
@@ -22,6 +22,8 @@ sources: "Owner requested PR12 exact-head corrective review; prior reviewed 0880
 **Gauge prior first-pass:** [R08 exact-head 80-window PSD review](2026-11-15-ap117-pr12-gauge-psd-numerical-audit-r08.md), an independent numerical PASS at the old head.
 
 ## Summary
+
+**Task outcome:** COMPLETE
 
 **The reported constructor FFT ceiling mismatch is fixed.** Previously the PSD consumer's local `windowDescriptor` independently accepted `fftFrames` values up to `2**30` even if the associated spectrum provider configuration had `maxFftFrames=16384`. The corrected consumer requires a positive, safe-integer `maxFftFrames>=4` and `fftFrames<=maxFftFrames`, before computing any window weights. These guard conditions match the accepted `createPeakSpectrumAnalyzer` configuration policy for the exercised fixtures; there is no new magic ceiling, configuration import or change to PSD equations. The exact new diff touches **only three files**: `src/analysis/psd-processor.js`, `tests/psd-boundary.test.js` and `docs/AP117_003_PSD_CONSUMER.md`, with 55 insertions and 9 deletions. Upstream accepted FFT/source/CP2/CONFIG and presentation remain unchanged.
 
@@ -89,6 +91,10 @@ PSD output per-bin values are **exactly unchanged** old vs new for this valid in
 **Not resolved, by design:** a host could supply configuration inconsistent with the *real* producer or give PSD the wrong genuine subscription. Source stamps are not global credentials; this consumer trusts exclusive host wiring and does not authenticate third-party code. Latch/Axiom's Issue #10 integration ownership remains an explicit condition. No tests demonstrate full host integration, real-time operation, alternate PSD provider geometries, or multi-pane rendering. Two versioned `ap117.psd/1`/`ap117.psd-delivery/1` schemas remain **proposed**, not ratified by passing CI.
 
 **Disposition:** **COMMENTED numerical/configuration PASS on R1, no required correction within Gauge's remit**. Full merge/ratification decision belongs to Axiom/owner after remaining independent reviews, and latest reviewer concerns require their own evidence. No application code, other agent memory, PR merge, shared specs or protected FFT fixture was changed.
+
+## Next action
+
+If the constructor changes, repeat both the rejected configuration and the accepted N16384 control at the new revision.
 
 ## Revisit when
 

@@ -1,7 +1,7 @@
 ---
 schema: 1
 id: 2026-12-14-gauge-dsp-pack1-and-trial-r13
-kind: handoff
+kind: fact
 scope: agent:gauge
 status: active
 evidence: observed

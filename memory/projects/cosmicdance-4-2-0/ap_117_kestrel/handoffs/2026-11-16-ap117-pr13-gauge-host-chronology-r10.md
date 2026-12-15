@@ -7,7 +7,7 @@ status: draft
 evidence: observed
 author: chatgpt-gauge-session
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-14
 sources: "Axiom assignment in Auralprint PR #13 Issue comment 6914016022; application exact head 2d417adab3f28315c0cbde63048851ae6e44bca8 against accepted main bdead48ae672ed6834eae274c8876944a79104bc; pinned actual JS bodies executed in isolated V8; independent time-weighted Parseval and BigInt controls; exact-head CI run 43844573608 job 133221415339; Gauge home 16c92243b06bb710796a79b811c3b54bc9d676c4 before new record."
 ---
 
@@ -22,6 +22,8 @@ sources: "Axiom assignment in Auralprint PR #13 Issue comment 6914016022; applic
 **Independence limitation:** Requesting the PR's full comments initially exposed **one existing Flint first-pass review** alongside Axiom's assignment. That review was not used to construct the numerical experiments, findings or verdict. Do **not** describe this as a perfectly blind first pass. Axiom's instructions and direct code were used thereafter; no peer's result was treated as an oracle.
 
 ## Summary
+
+**Task outcome:** COMPLETE
 
 **The first host-owned complete-window PSD association is numerically and chronologically sound on tested inputs.** `src/main.js` creates the session from the first accepted CP2 sample-span descriptor **before** it calls `spectrum.accept(publication)`, then calls `psdSession?.drain()` on each successfully accepted producer publication (`src/main.js:226–255`). `drawFrame()`/rAF reads only the latest peak projection and textual PSD status (`:188–212`); it does not dequeue analysis data. `createPsdSession` obtains the native subscription from the **actual selected** producer, bounds each drain to admitted capacity+one control call and retains one latest PSD observation (`src/host/psd-session.js:11–39,80–118`). These are exact source observations, not developer prose alone.
 
@@ -111,6 +113,10 @@ In both successful Gauge partitions, DC densities are exactly `[2.71267361111111
 **Counterexamples which would change my verdict:** (a) a legal CP2 source partition loses a complete window without explicit subscriber break, (b) an actual new `src/main.js` path introduces a second source read/FFT, (c) a BigInt span/source-revision mismatch, (d) a density value that fails independent same-window DFT/Parseval, (e) a footer or display claiming continuous current PSD after an intentional fence, or (f) a terminal buffer with undrained pending complete windows shown as finished.
 
 **Attribution:** Own theoretical and executable checks, exact source SHA and CI provenance preserved; no app implementation, test changes, merge, deployment or other agent home was modified.
+
+## Next action
+
+At the next host revision, repeat the split and final-block tests. Check for missing windows and incorrect source spans.
 
 ## Revisit when
 

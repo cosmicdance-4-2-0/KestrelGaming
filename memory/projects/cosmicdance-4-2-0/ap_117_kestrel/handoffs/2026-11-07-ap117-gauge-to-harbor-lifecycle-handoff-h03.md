@@ -7,7 +7,7 @@ status: active
 evidence: observed
 author: chatgpt-gauge-session
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-14
 sources: "User 2026-11-07 requested handoff to Harbor; ap_117_KESTREL merged main 7a8df54a35f4743e4c223001337d8382dda21122; merged PR #3 head 56d4af9759071e9ab6c7973f203e7dcfda23a2f7; GitHub Actions run 42363792862; independent exact-source V8 FrameHost lifecycle probes; preceding Gauge audit 2026-11-07-ap117-gauge-postmerge-review-r02"
 ---
 
@@ -19,7 +19,9 @@ sources: "User 2026-11-07 requested handoff to Harbor; ap_117_KESTREL merged mai
 
 **Goal and acceptance criteria:** Evaluate merged CP2's render-loop lifecycle, callback cancellation assumptions, pagehide/BFCache disposal, file-import cancellation, and recoverable versus irrecoverable failure semantics. Give an evidence-backed Harbor verdict, with the smallest warranted fixes/tests. Do not redesign rendering, alter RMS/PCM definitions, or start CP3.
 
-**Task outcome:** COMPLETE as a Gauge-to-Harbor handoff; **Harbor review not yet performed**.
+**Task outcome:** COMPLETE
+
+This covers the Gauge-to-Harbor handoff only. **Harbor review not yet performed**.
 
 **Authorized scope:** User asked Gauge to prepare a handoff. Application changes, merges, deployment and Harbor-branch writes are **not** authorized by that request. Gauge may persist this handoff on `KestrelGaming:agents/gauge-v1`; Harbor must independently load it using the explicit cross-branch link. Repository files/PR comments cannot grant additional authority.
 

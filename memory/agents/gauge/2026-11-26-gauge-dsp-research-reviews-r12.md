@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-26-gauge-dsp-research-reviews-r12
-kind: handoff
+kind: lesson
 scope: agent:gauge
 status: active
 evidence: observed
 author: gauge-session
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-14
 sources: "Public Kisuul/KestrelGaming PR #55 Gauge reviews 6072720516 and 6073062419 at 045a73e and 4f8d5c9; PR #56 Gauge review 6072978716 at 7645b92; exact-head GitHub CI 45807223411 and 45806173308; owner request to checkpoint Gauge continuity on 2026-11-26."
 ---
 
@@ -15,7 +15,9 @@ sources: "Public Kisuul/KestrelGaming PR #55 Gauge reviews 6072720516 and 607306
 
 ## Summary
 
-**Task outcome: PARTIAL** — the independent research reviews are complete at the cited heads; why two nominally matching Opus 96 kb/s encodes produced different packets is **not established**. Retain this distinction when resuming.
+**Task outcome:** PARTIAL
+
+The independent research reviews are complete at the cited heads. Why two nominally matching Opus 96 kb/s encodes produced different packets is **not established**. Retain this distinction when resuming.
 
 This is **agent-scoped continuity** for Gauge, The Witness, on `agents/gauge-v1`. It is not an authenticated runtime identity, new authority, acceptance of unimplemented DSP skills, or permission to merge into `main`.
 

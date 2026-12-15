@@ -7,7 +7,7 @@ status: draft
 evidence: observed
 author: chatgpt-gauge-session
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-14
 sources: "Owner-delivered Auralprint 117 Team Synchronization 02, Axiom authored 2026-11-07, local uploaded document; application main 0531e734a2ece59cd877ea8659069efee2e0a905; source-executed exact modules and independent Python cmath DFT 2026-11-14; Gauge own prior B1 design G05; no new team replies consulted."
 ---
 
@@ -22,6 +22,8 @@ sources: "Owner-delivered Auralprint 117 Team Synchronization 02, Axiom authored
 **Verdict:** **ALIGN ON OWNER'S ANALYSIS-FIRST GOAL; REQUEST A DEFINED COMPLETE-DELIVERY CONTRACT BEFORE IMPLEMENTING THE NEXT ANALYSIS CONSUMER.** Exact C-stream transport is an engineering choice, not yet accepted. Current mathematical B1 option C survives, but its *latest-only condition* must not be treated as a universal provider restriction.
 
 ## Summary
+
+**Task outcome:** COMPLETE
 
 **Completeness belongs to a specific observation sequence *and* a specific consumer delivery policy, not simply to the FFT calculation.**
 
@@ -172,6 +174,11 @@ A spectrum window is not intrinsically "late" merely because the canvas renders 
 **Unverified:** performance at 48k/192k on real hardware, allocation/fanout GC, high-rate multiple providers, multichannel synchronization, true live-device overrun handling, user visual comprehension/accessibility, full downstream PSD integration, Welch/noise statistical estimates, actual chosen delivery API. None is asserted implemented or passed here.
 
 **Paths/interfaces affected only if owner later authorizes engineering:** `src/analysis/spectrum-stream.js` output boundary, host wiring (`src/main.js` or appropriate extraction), new minimal delivery/consumer test, `docs/CP3_FREQUENCY.md` compatibility addendum and B1 design, CP3-B0 scope/roadmap if adopted. CP2/CP3-A numeric fixtures and `src/analysis/fft-amplitude.js` protected; do not change without independent mathematical justification. Future structured method/status envelope needs version discipline.
+
+## Next action
+
+Before a provider prototype, confirm whether the owner needs one PSD result or the complete series.
+Check partition invariance against that choice.
 
 ## Revisit when
 

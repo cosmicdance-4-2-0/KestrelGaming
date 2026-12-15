@@ -7,7 +7,7 @@ status: draft
 evidence: inferred
 author: chatgpt-gauge-session
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-14
 sources: "AP117-UX0 user handoff; pinned AP117 main 78c68bb5ccd3a3c45fb26eb48754e55cbfbb478a; Auralprint1 116 75e26348848f874329ca1ac95bb13576371ed2da; draft Legacy116Orb PR20 cd0ca25616a3f7277df0bc7bf1a913b8aec3957f; source inspection and local disposable Chromium mock checks on 2026-11-18."
 ---
 
@@ -16,6 +16,8 @@ sources: "AP117-UX0 user handoff; pinned AP117 main 78c68bb5ccd3a3c45fb26eb48754
 **Status:** Complete independent **provisional** design; **NOT** six-agent reconciliation, approved app architecture, implemented feature, final UX0 gate or merge authority. No AP117 production files or unrelated PSD/performance work touched. Gauge's conclusions are independent attributed design work; no cryptographic runtime identity is claimed.
 
 ## Summary
+
+**Task outcome:** COMPLETE
 
 **Preferred UX1 experiment: contextual instrument workbench.** Workspace owns instrument surface placement, layout and selection; Scene owns authored world/Scene entities and future explicit saved camera; host owns PCM/source, analysis resource identity/continuity, trustworthy subscription creation, clock, transport and single FrameHost. Instrument surfaces and Scene entities may share typed lifecycle vocabulary but are not the same authored object. An Inspector emits owner-validated commands, never changes PSD/RMS/FFT semantics by editing a presentation value. A small trusted descriptor catalog for the two existing scopes permits generic add/select/duplicate/reorder/remove without instrument-type branching in central UI; **not** a generic plugin API.
 
@@ -55,6 +57,10 @@ The competing scene-first interaction design is worth a deliberately separate UX
 - Only Mothlight UX0 first pass [Issue #21](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/21) was identified at the time of source investigation; Axiom/Kite recorded first passes were not found. I deliberately did **not** consume Mothlight's report or claim to reconcile other agents. Formal Gauge adversarial review against all three first-pass artifacts must be rerun after they exist. Preserve disagreement rather than claiming consensus.
 
 **UX1 proposed scope:** descriptor-driven two-scope workspace, exact scientific status/provenance/read-only inspector, desktop rail/mobile accessible sheet, session-only layout/Undo and one host-owned binding projection, with no DSP/backend changes. **UX2 proposed scope:** minimal Scene viewport/entity lifecycle, gesture-owner arbiter and touch/keyboard camera tests using 116 as behavioral oracle, then comparative user observations for A versus B. Both require explicit owner handoff/acceptance and independent rollback boundaries.
+
+## Next action
+
+If the owner requests reconciliation, compare the three independent UX0 proposals at their recorded revisions. Keep unresolved objections visible.
 
 ## Revisit when
 

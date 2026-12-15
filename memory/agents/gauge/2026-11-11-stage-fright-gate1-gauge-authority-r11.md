@@ -1,13 +1,13 @@
 ---
 schema: 1
 id: 2026-11-11-stage-fright-gate1-gauge-authority-r11
-kind: handoff
+kind: lesson
 scope: agent:gauge
 status: draft
 evidence: inferred
 author: chatgpt-gauge-session
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-14
 sources: "STAGE0-G1-AUTHORITY-01 handoff MOTHLIGHT_GAME1_STAGE_FRIGHT e538b19c781d28e7c0754cb8438f401b3b93efd3; own assigned issue #14; seven immutable Stage Fright sources at 107ae2b446405d225feac01595e9ead08d679bde (SF-0004); Gauge home pre-report a1afbc2e495eee1f3dfaa925843d4cbbd9d3dcaa; independent theoretical design only, no new Gate 1 peer responses read."
 ---
 
@@ -19,7 +19,9 @@ sources: "STAGE0-G1-AUTHORITY-01 handoff MOTHLIGHT_GAME1_STAGE_FRIGHT e538b19c78
 **Shared immutable handoff:** [STAGE0_GATE1_AUTHORITY_HANDOFF.md @ `e538b19c`](https://github.com/cosmicdance-4-2-0/MOTHLIGHT_GAME1_STAGE_FRIGHT/blob/e538b19c781d28e7c0754cb8438f401b3b93efd3/docs/reviews/STAGE0_GATE1_AUTHORITY_HANDOFF.md).
 **Game design source pin:** `107ae2b446405d225feac01595e9ead08d679bde`; planning state `0.0.2.4/SF-0004`. Do not substitute current main.
 **Gauge own source home:** `agents/gauge-v1@a1afbc2e495eee1f3dfaa925843d4cbbd9d3dcaa` before this report. Prior own Stage 0 [r10](2026-11-09-stage-fright-stage0-gauge-independent-review-r10.md) used for continuity.
-**Task result:** COMPLETE — independent **design-only** handoff; no implementation, schema ratification, code modification or tests of gameplay executed.
+**Task outcome:** COMPLETE
+
+Independent **design-only** handoff. No implementation, schema ratification, code modification or tests of gameplay executed.
 **Verdict:** **CONDITIONAL PASS for a minimally executable authority model, with explicit contract changes required before the Gate 1 integrator can ratify a phase/conflict table.** The required changes are not observed runtime defects. Nothing here is binding on Mothlight.
 
 ## Summary
@@ -201,6 +203,10 @@ The identifiers and cases below follow the immutable handoff. Where Stage 4/6 po
 **Affected paths if later adopted (Mothlight decision only):** `docs/reviews/STAGE0_RECONCILIATION.md` (new source-pinned Gate 1 reconciliation, do not rewrite old reports), `docs/contracts/V0_PLANNED_CONTRACTS.md` (proposed C00/C01/C02/C03/C04/C05/C07/C11 phase/invariant text), `docs/design/STAGE2_JUDGMENT_EXPERIMENT.md` (paper collision and time examples), `docs/ROADMAP.md` (gate tracking), `docs/changes/<new-SF-ChangeID>.md` / `CHANGELOG.md` / `version.json` only **after** an owner-accepted integration according to `docs/VERSIONING.md`. No path changes authorized by this report.
 
 **Preserve unchanged:** one simulated world, in-world stagehand and progressing Play, independent Actor intentions, limited Ghost perception, Director precommit veto-only policy, expensive real physical danger, Fifth Bell request distinct from safety/evacuation, headless determinism, renderer nonauthority, mundane first judgment pair, optional future binding and honest partial wins.
+
+## Next action
+
+After reconciliation, test the phase order and resource accounting against the accepted fixture.
 
 ## Revisit when
 

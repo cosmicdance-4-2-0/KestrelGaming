@@ -7,7 +7,7 @@ status: active
 evidence: observed
 author: chatgpt-gauge-session
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-14
 sources: "Axiom CP3-B1 Gauge assignment uploaded 2026-11-07; Issue #6; ap_117_KESTREL main@0531e734a2ece59cd877ea8659069efee2e0a905; production CP3-A FFT/source; independent Python cmath, SciPy 1.17.0 and source-executed V8 oracles; postmerge CI 42438949177"
 ---
 
@@ -17,7 +17,9 @@ sources: "Axiom CP3-B1 Gauge assignment uploaded 2026-11-07; Issue #6; ap_117_KE
 
 ## Summary
 
-**Task outcome: COMPLETE — independent *design only*.** Nothing implemented, merged, deployed, or changed in the application. This proposal is not yet agreed with Axiom, Flint, Harbor, or owner.
+**Task outcome:** COMPLETE
+
+**Independent *design only*.** Nothing implemented, merged, deployed, or changed in the application. This proposal is not yet agreed with Axiom, Flint, Harbor, or owner.
 
 **Numerical verdict: high confidence.** Select a one-sided, complete-window, no-detrend **modified periodogram**, with linear normalized PCM amplitude squared per Hz. Normalize with the **sum of squared window coefficients** and the source sample rate; do not reuse the coherent-amplitude normalization as PSD. There is no physical power, dB, loudness, band-energy or statistical noise-floor certification.
 
@@ -181,7 +183,9 @@ Proposed tolerances for normal finite normalized Float32 input at 48kHz: **per b
 
 Only benchmark what distinguishes A versus C or could justify B. On the same real target browser/device, same synthetic/local PCM, source block chronology, source rate (48k/192k), M/H/Nfft/window, observation count and two Canvas views, measure separately analysis+PSD CPU time per consumed PCM block/window, p50/p95/p99 and max, allocations/GC, scheduled-versus-processed sample windows, main-thread responsiveness and actual frame pacing. Compare CP3-A baseline to A's extra PSD FFT and C's O(Nfft) conversion. Do not infer from Node FFT microbenchmark or claim sample-time cadence is a browser-time SLA: 480 frames/48k is 10ms, 480 frames/192k 2.5ms. Owner must set target-device budget; no invented performance threshold, persistent telemetry or extra app framework. Prefer mathematical correctness over microbenchmark wins.
 
-## Next action — decisions to reconcile before implementation
+## Next action
+
+Reconcile these decisions before implementation.
 
 1. Axiom and owner decide the *estimand*: no-detrend **single-window periodogram** with window-weighted mean-square integral, versus an independently configurable PSD or averaged statistical noise-floor estimator. If the latter, this C proposal is not sufficient and A becomes appropriate.
 2. Decide C vs A explicitly with Flint. C is best for minimal B1 under the accepted CONFIG.spectrum shared window and latest-only output; A is best for independent PSD method lifetime/configuration. B shared-core refactor lacks current demonstrated necessity.
