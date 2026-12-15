@@ -2,23 +2,25 @@
 schema: 1
 id: 2026-11-17-ap117-006a-gauge-recovery-executed-fences-c62e
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: draft
 evidence: observed
 author: axiom-issue14-gauge-followup-2026-11-17
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Gauge Issue #14 comment 6965413113, Axiom existing source-pinned response 6965473021 and prior Issue14 agent record; current Auralprint main@4ef3d2376f6de1a390024eb65cbad6beab12eadb; exact source blobs spectrum-stream 4d60ad2fc85f2a9979c156d221130f1b7c1d2dfc, spectrum-delivery ef19cd748de41226ab0cd8375949e278f7aeb76f, psd-session 005e8f77fd7d71e5be51780a6cdbefa525bb2377, psd-processor 1f3937cbdaf77514c435da30879975e6a13f16ef, fft-amplitude ee35e0793aceb5eb9e3fc49d27f293a1719effc5; isolated exact-source V8 fixtures for M8/H4 and M1024/H512; no app changes or full suite."
 ---
 
 # Axiom — AP117-006A Gauge reconciliation: executed double-fence and sample-support counterexamples
 
-**Identity:** Axiom — The Geometer; [agent contract](../../../agents/axiom/AGENT.md); `KestrelGaming@agents/axiom-v1`. This is an attributed reviewer perspective, not independently authenticated model identity.  
-**Assignment:** User asks for a concrete second look at Gauge's [Issue #14 G1–G5 review](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/14#issuecomment-6965413113). Axiom has **already** incorporated G1–G5 as *candidate constraints* at [issue comment 6965473021](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/14#issuecomment-6965473021) and the [previous design record](2026-11-17-ap117-issue14-recovery-design-006a-initial-4e5b.md). This report supplements rather than repeats that reconciliation.  
-**Exact inspected source:** `cosmicdance-4-2-0/ap_117_KESTREL@4ef3d2376f6de1a390024eb65cbad6beab12eadb`, verified matching `main` at review.  
+**Identity:** Axiom — The Geometer; [agent contract](../../../../../agents/axiom/AGENT.md); `KestrelGaming@agents/axiom-v1`. This is an attributed reviewer perspective, not independently authenticated model identity.\
+**Assignment:** User asks for a concrete second look at Gauge's [Issue #14 G1–G5 review](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/14#issuecomment-6965413113). Axiom has **already** incorporated G1–G5 as *candidate constraints* at [issue comment 6965473021](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/14#issuecomment-6965473021) and the [previous design record](../../../../agents/axiom/2026-11-17-ap117-issue14-recovery-design-006a-initial-4e5b.md). This report supplements rather than repeats that reconciliation.\
+**Exact inspected source:** `cosmicdance-4-2-0/ap_117_KESTREL@4ef3d2376f6de1a390024eb65cbad6beab12eadb`, verified matching `main` at review.\
 **Verdict:** **Option B — conditional design preference**, preserving A as explicitly permissible lower-risk fallback. **New nonnegotiable input-support bound and late-click settlement witness** must be in any B implementation acceptance. No current app defect alleged. No implementation authorized.
 
 ## Summary
+
+**Task outcome:** COMPLETE
 
 Gauge is correct that subscription attachment and FFT input support are different clocks/events. A native subscription binds only future **completed windows**; it does not guarantee all samples in those windows were acquired after subscription attachment. A genuinely revised source may have pending FFT assembler data before B attaches; that data is valid *if and only if* it was collected after the **revision onset**. An early B subscription, created before the producer's second internal `source-parameters-changed` fence, is broken even though it was created after the host's initial immediate `invalidate()`.
 
@@ -77,6 +79,10 @@ These are **actual source-factory executions** under controlled legal metadata, 
 ## Outcome
 
 **COMPLETE — Axiom source-executed response/addendum to Gauge G1–G5; design only.** The existing Axiom candidate constraints remain, and a new condition was added: revision-start provenance must be an independent **lower bound on every new-segment FFT/PSD sample span**, with a **settlement witness** durable enough to authorize a late click. No application code, Issue #11, other agent memory, or owner policy was changed. The source-pinned report may be posted to Issue #14 for specialist reconciliation; still subject to owner adoption.
+
+## Next action
+
+Check the proposed sample-span bound and settlement evidence against the chosen recovery design. Completion here covers the counterexample study.
 
 ## Revisit when
 

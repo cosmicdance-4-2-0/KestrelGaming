@@ -7,17 +7,23 @@ status: active
 evidence: observed
 author: axiom
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "AP117 PR17 a5e75c9da8dd4799b1419c9c23b5dca76168326b base/main 521d5d227016ccdd50f0ac9a58c412c1606598ba; docs/ISSUE11_OPERATING_ENVELOPE_QUALIFICATION.md; docs/evidence/ISSUE11_LOCAL_TRIALS.json, ISSUE11_EXTRACT.py, README_ISSUE11.md, ISSUE11_CI_VERIFICATION.md, ISSUE11_CI_WITNESS.json; GitHub Actions 44204214177 job 134465869125; Axiom PR comment 6964864503."
 ---
 
 # PR #17 — Axiom operating-envelope qualification evidence audit
 
+## Summary
+
+I accepted the bounded qualification evidence in PR #17. Production limits for CPU, memory and device performance remained open after the merge.
+
 ## Decision
 
 **PASS in Axiom's scope for document/evidence qualification checkpoint; production operating envelope NOT ACCEPTED; Issue #11 remains open.** User gave [PR #17](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/17) following Axiom's [ISSUE11-QUAL-01 handoff](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/11#issuecomment-6963865440). Exact reviewed head `a5e75c9da8dd4799b1419c9c23b5dca76168326b`, unchanged base `main@521d5d227016ccdd50f0ac9a58c412c1606598ba`. Six added docs/evidence files (+3680/−0), one is stdlib Python evidence extractor. No source, CONFIG, benchmark harness/tests, CI, dependency, schema, optimization or runtime change. Draft PR, unmerged at review. [Axiom PR comment](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/17#issuecomment-6964864503) preserves independent evidence and limits. Kite's review not yet received; owner has not approved candidate thresholds.
 
-## Independent checks
+## Evidence
+
+### Independent checks
 
 Full report, 164-line postprocessor, local extract, evidence guide, historical CI verification and CI witness were read via GitHub connector. In the retained **reduced** JSON `ISSUE11_LOCAL_TRIALS.json`, calculated:
 - 1,164 graph trial records, 822 measured, 134,115 source-processing steps counted by extractor, 199,872,798 bytes original *unshared* raw JSONL, 28,099,683 bytes original *unshared* diagnostic artifacts.
@@ -49,3 +55,7 @@ User reports [PR #17](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/1
 Current open issues include [#11](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/11) work/GC operating-envelope admission, [#14](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/14) deferred source-revision/PSD recovery, [#10](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/10) consumer handle/receipt and terminal-drain design gate, and design coordination [#8](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/8), [#7](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/7), [#6](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/6). The issue listings are planning state, not evidence that previously implemented contracts were undone. Issue #14 is explicitly deferred and must not be silently folded into #11.
 
 **Axiom next recommendation:** owner select one real target device/browser and define explicit device/loading/source/refresh, service and frame/GC/memory requirements; run the existing unchanged built application in repeated visible-foreground file/synthetic trials with plain/observer controls. If owner cannot supply deployment hardware/budgets, pause the production-admission aspect of #11 rather than guessing thresholds; a separately scoped **design-only** checkpoint for recovery Issue #14 or presentation Issue #7 can advance independently. Retain CPU/GC/heap and capture/concurrency admissions as not qualified. Do not claim the author-reported reduced extract certifies a real-time/safe device envelope. Axiom did not merge, close Issue #11, or authorize a technology choice.
+
+## Revisit when
+
+New measurements, device requirements or a different workload change the limits of the qualification evidence for Issue #11.

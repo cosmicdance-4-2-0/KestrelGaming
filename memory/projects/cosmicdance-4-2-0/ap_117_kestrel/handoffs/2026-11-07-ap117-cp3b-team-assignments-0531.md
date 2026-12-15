@@ -2,18 +2,20 @@
 schema: 1
 id: 2026-11-07-ap117-cp3b-team-assignments-0531
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-coordination-session
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-15
 sources: "User directive to involve the full seven-engineer Kestrel roster early; KestrelGaming agents/ROSTER_V1.json, docs/ENGINEERING_PARTY_V1.md; ap_117_KESTREL main@0531e734a2ece59cd877ea8659069efee2e0a905 and GitHub issues #6 / #7."
 ---
 
 # Auralprint 117 CP3-B — collaborative design assignment
 
 ## Summary
+
+**Task outcome:** IN PROGRESS
 
 **User direction:** Axiom is primary integrator for Auralprint 117, but should enlist the six other Kestrel engineers in *design*, not wait until implementation for review. In particular, Gauge should co-design CP3-B1's mathematical specification, and Mothlight, Kite and Flint are the initial CP3-B2 visual/presentation design team.
 
@@ -41,6 +43,10 @@ Team identity: Axiom, Gauge, Flint, Harbor, Mothlight, Kite, Latch. The roster d
 - Issue #6 asks Gauge to prepare a contract decision including independent oracle and algebraic power density integration, not merely later verification.
 - Issue #7 explicitly asks independent initial first passes from Mothlight and Kite before Flint reconciles solutions, avoiding manufactured consensus.
 - The current app main includes accepted CP3-A amplitude spectrum, finite-block RMS, one PCM read, two host-owned Canvas surfaces, one FrameHost; CP3-B remains design only.
+
+## Next action
+
+Collect independent proposals for the PSD math and its presentation before reconciling them into a design.
 
 ## Revisit when
 

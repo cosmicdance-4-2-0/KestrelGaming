@@ -2,16 +2,22 @@
 schema: 1
 id: 2026-11-17-ap117-006b-pr18-b0-implementation-6b1a
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: draft
 evidence: observed
 author: axiom
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Auralprint PR #18 head de5505487ce8dbd5f260b6dcb7aaff945e6cfb62 base main 4ef3d2376f6de1a390024eb65cbad6beab12eadb; Issue14 owner B0 adoption comment 6968694625, Issue14 AP117-006B implementation notice 6969310336, PR18 review handoff 6969306667, Actions run 44239150013 job 134582460938; original pinned AP117-005B source 4bc1245e9fb979a49bdc2b56c57c8787ef667155."
 ---
 
 # Axiom — AP117-006B implementation delivery and verification at PR #18
+
+## Summary
+
+**Task outcome:** PARTIAL
+
+I delivered the B0 recovery implementation on draft PR #18 and corrected the two issues described in the follow-up below. Independent review of the changes was still pending.
 
 ## Owner direction
 
@@ -25,7 +31,9 @@ User explicitly ordered “Go for implementation. Fast, Before we go for a rewri
 - `docs/AP117_006B_B0_PSD_RECOVERY.md`: behavior, provenance limits, protected benchmark source pin, review stop, rollback.
 - `tests/analysis-envelope.test.js`: retains historical benchmark guard by asserting runtime byte mismatch **must fail closed** and publish no trial data on this implementation branch; the old 72-trial test executes only when current runtime actually matches the original pinned source. No benchmark driver scripts/pin or protected source bytes altered. This is a **disclosed narrowing of CI benchmark witness**, not new performance qualification.
 
-## Exact-head CI and limits
+## Evidence
+
+### Exact-head CI and limits
 
 [GitHub Actions run 44239150013](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/44239150013), [job 134582460938](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/44239150013/job/134582460938), status **SUCCESS**. Axiom independently fetched/inspected CI log: **150/150 Node tests, no failures/skips**, static build, official HTML validation, Chromium offline/browser smoke, rendered-HTML checks, artifact upload and whitespace passed. Attribution is GitHub CI, not local Axiom full-suite rerun.
 
@@ -33,7 +41,7 @@ First CI at earlier head `3dda4fb...` failed 149/150 solely because historical b
 
 **Evidence limits/unresolved:** no new proposed B0 source-machine model checked in Harbor's independent V8 7-case set; those source-executed controls predate code and do not verify the new host click. New app test covers normal default B480 case, not additional late-click frontier>0, M8/H4 first revised [8,20) with 2 missed completions, pending pause/failed admission/short EOF, wrong-origin equal-stamp hostile case. Existing integration and native tests cover many constituent transitions, but independent specialized reviews requested at [PR handoff](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/18#issuecomment-6969306667). Reviewers: Harbor lifecycle, Latch native origin, Gauge input support, Mothlight accessibility, Flint minimality, Kite smallest falsifiers. The new feature must not be declared complete based on CI alone.
 
-## Next
+## Initial review plan
 
 Wait for exact-head independent PR #18 reviews, correct bounded blockers on the same branch, rerun CI and publish exact reviewed SHA. Owner retains merge authorization. Keep Issue #14 open pending B0 contract/code acceptance, Issue #11 parked/open. No Rust/Java/Kotlin rewrite, second FFT, schedule loop, source read, renderer, CONFIG or production DSP change.
 
@@ -51,6 +59,10 @@ Axiom implemented bounded corrections on **PR #18** branch `task/ap117-006b-b0-p
 **Exact-head verification:** [GitHub Actions run 44249594433](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/44249594433), job `134616722608`, **SUCCESS at `659f3ac6...`**. Axiom fetched CI job evidence: **150/150 Node tests PASS, 0 failed, HTML validation and Chromium browser/offline smoke PASS**. Intermediate heads did fail: new test incorrectly asserted a previous-segment label after the session had already been disposed (corrected to last accepted historical count/span), and the browser test attempted a new tab after pagehide and timed out (moved keyboard test into known-running browser page). No ignored/redacted failures at latest exact head. These are **GitHub CI outcomes, not local Axiom test execution**.
 
 [Implementer correction and reviewer stop 6970746446](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/18#issuecomment-6970746446) requests targeted **second-pass** independent review on this corrected pin. Remaining proposed test: first revised `spectrum.accept` completing **nonzero FFT windows** at alternate legal geometry (M8/H4, B12), currently verified in swarm source probes but not in checked-in end-to-end B0 host CI; any blocker must be resolved before unconditional acceptance. Formal owner merge authority remains separate. **PR #18 remains DRAFT/unmerged; Issue #14 OPEN; Issue #11 parked/open.**
+
+## Next action
+
+Use the corrected revision in the follow-up below for renewed review. Check retention of measured history and the recovery boundary before recommending a merge.
 
 ## Revisit when
 

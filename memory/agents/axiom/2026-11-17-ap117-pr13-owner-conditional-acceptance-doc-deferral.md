@@ -1,17 +1,21 @@
 ---
 schema: 1
 id: 2026-11-17-ap117-pr13-owner-conditional-acceptance-doc-deferral
-kind: closeout
+kind: decision
 scope: agent:axiom
-status: owner-accepted-conditionally
+status: active
 evidence: observed
 author: axiom-pr13-final-doc
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Owner's direct 2026-11-17 conditional acceptance request; Auralprint PR13 docs commit ed6a0523d8351229a1aed6cc311804797b0ab587, previous R1 head bce44420bb7053556a10d40fef97afd91ad9c499, base main bdead48ae672ed6834eae274c8876944a79104bc; Issue14 and PR comment 6943388382."
 ---
 
 # AP117-004 PR13 — owner accepted prototype hold-on-break limitation; documented future deferral
+
+## Summary
+
+Original classification was `closeout` with status `owner-accepted-conditionally`.
 
 Owner said **"Conditionally accepted. Make the documentation clear that this is a known limitation, deferred till future work."** Applies only to the bounded AP117-004 prototype, not permanent instrument behavior.
 
@@ -23,6 +27,12 @@ Axiom updated one **documentation-only** source in the actual open draft PR13 br
 
 Prior exact R1 head `bce44420bb7053556a10d40fef97afd91ad9c499` got Harbor/Mothlight/Flint targeted PASS and CI 131/131 via workflow `44047034181`; those are **historical**, not new commit CI. First-pass Latch/Gauge/Kite remain pinned to original PR13 head. With no production code changed, Axiom recommends **GO for OWNER merge of documentation-updated PR13**, contingent on validating the new head/CI and owner controlled merge. Issue10 closes only after accepted merge.
 
-## Final verification and merge recommendation
+## Evidence
+
+### Final verification and merge recommendation
 
 Verified updated doc-only PR13 head `ed6a0523d8351229a1aed6cc311804797b0ab587` against accepted unchanged main `bdead48ae672ed6834eae274c8876944a79104bc`, still draft/unmerged, mergeable. GitHub commit lists **only `docs/AP117_004_HOST_PSD_SESSION.md`** changed. [New-head Actions run 44050839890](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/44050839890), job 133927948804, completed **success**; Axiom independently read runner log **131/131 Node tests, zero fail/skipped**, build, official Nu HTML, Chromium offline/browser smoke and whitespace success (CI-run tests, not Axiom local full-suite). Posted [Axiom final GO for owner merge comment 6943422172](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/13#issuecomment-6943422172). Owner condition fully satisfied and recorded; **no actual merge** performed. Issue14 remains future recovery; agreed Issue11 operating envelope next.
+
+## Revisit when
+
+The owner changes the prototype policy or Issue #14 introduces recovery after a genuine source edit.

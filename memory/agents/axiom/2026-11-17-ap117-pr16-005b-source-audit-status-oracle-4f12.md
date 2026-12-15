@@ -7,7 +7,7 @@ status: active
 evidence: observed
 author: axiom
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Auralprint PR16 head f7b6b0003d6384369075fa3ecf449a1aec912419 base 4bc1245e9fb979a49bdc2b56c57c8787ef667155, 5 added files; source reads scripts/analysis-envelope-cases.js, scripts/measure-analysis-envelope.mjs, scripts/measure-analysis-browser.mjs, tests/analysis-envelope.test.js, docs/AP117_005_OPERATING_ENVELOPE.md; GitHub Actions run 44071078219 job 133997155300; PR comment 6960748899."
 ---
 
@@ -19,7 +19,9 @@ sources: "Auralprint PR16 head f7b6b0003d6384369075fa3ecf449a1aec912419 base 4bc
 
 Posted [Axiom PR #16 review](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/16#issuecomment-6960748899).
 
-## Evidence and issue
+## Evidence
+
+### Evidence and issue
 
 **P2: broken/historical PSD can pass actual-app benchmark diagnostic.** `scripts/measure-analysis-browser.mjs:102-120` `parseAppSnapshot()` parses `sampleRange`, `complete windows` count, `last span` and `canvasCount=2`. It computes and checks `W(T)`, but never evaluates state/currentness. A source-transcribed V8 check confirmed a `PSD broken (subscriber-delivery-overrun)` diagnostic with `complete windows: 374` and matching `last span: [190976, 192000) (historical)` passes all parser assertions when range is `191520–192000`; the parser then sets `exactScientificCounts=true`. Production `src/main.js:60-87` intentionally labels `broken`, `historical`, `drained`, `session ready; source paused`; the test harness ignores those semantics. The current unit negative test mutates count to 373 only. Required narrow change: require compatible valid PSD state for COMPLETE/PAUSED control, reject historical/discontinuous/broken/unassociated states even when geometry matches, add positive and counterexample tests, preserve source and numerical contracts. No production DSP change.
 

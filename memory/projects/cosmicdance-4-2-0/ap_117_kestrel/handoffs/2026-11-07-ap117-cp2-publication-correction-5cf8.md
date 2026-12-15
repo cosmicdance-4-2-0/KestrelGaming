@@ -2,18 +2,20 @@
 schema: 1
 id: 2026-11-07-ap117-cp2-publication-correction-5cf8
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-implementation-session
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-15
 sources: "Flint PR #2 audit at 47ac4006bdfc717c47f8f79b8497d90c1455362d; Gauge prior CP2 numerical/continuity audit; application fix 5cf81245fc6087fb83a4cfba660f17e32f37cfe0; GitHub Actions 42354884756."
 ---
 
 # Axiom CP2 publication correction — Flint and Gauge audit follow-up
 
 ## Summary
+
+**Task outcome:** COMPLETE
 
 **Outcome: COMPLETE bounded application correction and exact-head GitHub CI; independent acceptance and owner merge remain pending.** The application PR #2, [ap_117_KESTREL](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/2), advanced from Flint-reviewed `47ac4006bdfc717c47f8f79b8497d90c1455362d` to `5cf81245fc6087fb83a4cfba660f17e32f37cfe0` on `foundation/axiom-file-pcm-cp2` without merge.
 

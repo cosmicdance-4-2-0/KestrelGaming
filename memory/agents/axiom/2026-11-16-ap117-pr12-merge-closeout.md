@@ -1,19 +1,27 @@
 ---
 schema: 1
 id: 2026-11-16-ap117-pr12-merge-closeout
-kind: closeout
+kind: fact
 scope: agent:axiom
-status: accepted
+status: active
 evidence: observed
 author: axiom-merge-closeout
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-15
 sources: "Auralprint PR12 merge metadata, accepted new main bdead48ae672ed6834eae274c8876944a79104bc, PR12 reviewed source 2acfeb9daf3b5714424455afc64bcffd237c23d7, Axiom acceptance comment 6910615461, issue #10 and #11 current open status."
 ---
 
 # Auralprint 117 — PR #12 merged, AP117-003 headless PSD consumer accepted
 
-## Verified merge and baseline
+## Summary
+
+Original classification was `closeout` with status `accepted`.
+
+I confirmed the owner merged PR #12. This established the headless PSD consumer baseline and left host integration open.
+
+## Evidence
+
+### Verified merge and baseline
 
 Owner reported PR #12 merged. GitHub connector independently verified:
 - [PR #12](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/12) **merged**, `merged_at=2026-11-16T08:05:15Z`;
@@ -37,3 +45,7 @@ Source/consumer complete-window, history/fence/EOF, bounded overrun and origin l
 ## Next
 
 When owner authorizes Codex next assignment, plan with new `main@bdead48ae672ed6834eae274c8876944a79104bc`, repo AGENTS.md and current issue requirements; preserve config source-of-truth, immutable shipped releases, independent senior review, Codex sandbox branch pushed + draft PR, never automatic merge/release. Axiom coordinates changes, six seniors preserve dissent, owner merges.
+
+## Revisit when
+
+Host wiring consumes the PSD output, the accepted merge changes or a numerical counterexample challenges this baseline.

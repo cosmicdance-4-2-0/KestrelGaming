@@ -1,19 +1,27 @@
 ---
 schema: 1
 id: 2026-11-15-ap117-pr12-six-review-reconciliation-r1
-kind: review
+kind: decision
 scope: agent:axiom
 status: active
 evidence: observed
 author: axiom-six-review-psd
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-15
 sources: "Auralprint PR12 exact head 0880fc8df9182cce9ed2c645e324a2d291375281; main 2957be0f2bf44ffd1865e21507f4c2ad94a34e1f; source-pinned six PR reviews & five preserved full reports; Axiom PR comment 6909729296; CI run 43789892097 119/119 tests; upstream src/analysis/fft-amplitude.js accepted resource gate; Codex R1 local handoff."
 ---
 
 # Auralprint 117 — PR #12 six-specialist reconciliation
 
-## State and judgment
+## Summary
+
+Original classification was `review`.
+
+I asked for one correction before recommending PR #12. The PSD constructor had to reject FFT sizes outside the producer’s configured limit before computing window weights.
+
+## Evidence
+
+### State and judgment
 
 All six independently attributed engineers finished reviews pinned to `0880fc8df9182cce9ed2c645e324a2d291375281` against accepted `main@2957be0f2bf44ffd1865e21507f4c2ad94a34e1f`. PR remains draft/unmerged with six **new** files: headless `src/analysis/psd-processor.js`, four test sources and contract doc; accepted CP2/CP3-A/FFT/delivery, UI, scheduler, CONFIG untouched. GitHub Actions [run 43789892097](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/43789892097) ran 119/119 Node tests, static build, HTML and existing Chromium smoke; CI/implementer evidence, not Axiom independent local full-suite rerun. [Axiom's PR comment 6909729296](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/12#issuecomment-6909729296) contains complete public decision/handoff.
 
@@ -40,3 +48,7 @@ All six independently attributed engineers finished reviews pinned to `0880fc8df
 ## Next
 
 Human relays R1 file or [Axiom public PR handoff](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/12#issuecomment-6909729296) to Codex. Wait for owner to bring updated PR SHA (not work asynchronously). Verify new head/CI/relevant tests and focused reruns; if accepted then recommend owner merge of narrow headless AP117-003 candidate, no Axiom merge without owner instruction.
+
+## Revisit when
+
+The replacement constructor is available for focused checks or the producer’s FFT limits change.

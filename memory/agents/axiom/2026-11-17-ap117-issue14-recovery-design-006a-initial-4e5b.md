@@ -1,19 +1,27 @@
 ---
 schema: 1
 id: 2026-11-17-ap117-issue14-recovery-design-006a-initial-4e5b
-kind: design
+kind: decision
 scope: agent:axiom
 status: draft
 evidence: observed
 author: axiom
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Auralprint main@4ef3d2376f6de1a390024eb65cbad6beab12eadb; Issue #11 owner parking comment 6965209785; Issue #14 source-pinned initial design comment 6965232646; Issue #10; src/main.js; src/analysis/spectrum-stream.js; src/analysis/spectrum-delivery.js; src/analysis/psd-processor.js; src/host/psd-session.js; src/audio/synthetic-sine.js; tests/app-integration.test.js; docs/AP117_004_HOST_PSD_SESSION.md."
 ---
 
 # AP117-006A — Issue #14 initial recovery design, after owner parks Issue #11
 
-## Owner scheduling / source pin
+## Summary
+
+Original classification was `design`.
+
+The owner parked Issue #11 and selected manual B0 recovery for Issue #14 after considering the alternatives below. That decision covered the design only.
+
+## Evidence
+
+### Owner scheduling / source pin
 
 User directed: “I think we should stick a pin in #11 and come back to it later. Lets tackle #14 instead.” Verified Auralprint `main@4ef3d2376f6de1a390024eb65cbad6beab12eadb` with PR #15 (005A design), #16 (005B benchmark harness) and #17 (bounded qualification docs) integrated; #11 still open, performance admission unapproved. Published [owner scheduling checkpoint on Issue #11](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/11#issuecomment-6965209785): **parked**, not closed. Preserved evidence. No new device/performance/config work authorized.
 
@@ -74,3 +82,7 @@ User: “Im gonna play follow the leader. Lets accept B0.” Axiom treated this 
 B0: genuine authorized synthetic edit -> old PSD historical and bounded edit ticket; first successful nonfinal revised `spectrum.accept` settles second fence, records revisionStartFrame and producer frontier; only then enable user-clicked **Start new PSD segment**. No early request queue or auto-attach. User click revalidates source-instance authority/edit/settlement/nonterminal state, disposes old native association, preserves one historical summary, creates a new native same-epoch/new-revision PSD session, tracks attach frontier/cursor and first PSD span. New segment is unmeasured until a real observation. Distinguish cross-revision break, unobserved completions, pre-attachment-but-post-revision FFT input support and Canvas coalescing; no imaginary backfill or gap-free history. Failed transitions/terminal/revision changes/faults/disposal fail closed; native cap4 and one read/FFT/timer remain. Existing A restart is fallback.
 
 Previous **B pending-early** remains a preserved competing design, not selected first implementation; Harbor's B0 source-executed seven trials and Gauge's mathematical/authority caveats are incorporated. AP117-006B host recovery implementation would require **separate owner implementation authorization**. At acceptance check, specialist Issue14 submissions from Latch/Flint/Kite/Mothlight were not yet present; their independent review can further sharpen tests/risk and must not be misrepresented as complete. Issue11 parked/open; Issue14 open. No app code or acceptance tests modified.
+
+## Revisit when
+
+The recovery design, producer fences or owner’s choice of B0 changes, or implementation reveals a sample from the previous revision.

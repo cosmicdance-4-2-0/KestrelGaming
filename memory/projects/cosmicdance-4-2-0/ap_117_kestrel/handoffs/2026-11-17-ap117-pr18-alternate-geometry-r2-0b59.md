@@ -2,18 +2,20 @@
 schema: 1
 id: 2026-11-17-ap117-pr18-alternate-geometry-r2-0b59
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: draft
 evidence: observed
 author: axiom
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Auralprint PR #18 head 0b5902ba0934205ec1fbf4954c445f8fd80d4ee3 vs main 4ef3d2376f6de1a390024eb65cbad6beab12eadb; GitHub Actions run 44254032526 job 134631292693; PR comment 6971373114; prior reviewer packet 6970456301."
 ---
 
 # Axiom — AP117-006B alternate-geometry host regression and R2 review dispatch
 
 ## Summary
+
+**Task outcome:** PARTIAL
 
 With owner instruction to proceed on the previously recommended PR #18 completion checkpoint, added an **actual-host test-only** legal M8/H4/B12 B0 recovery regression in `cosmicdance-4-2-0/ap_117_KESTREL`, branch `task/ap117-006b-b0-psd-recovery`. The latest exact head is `0b5902ba0934205ec1fbf4954c445f8fd80d4ee3`; base remains `main@4ef3d2376f6de1a390024eb65cbad6beab12eadb`. The PR remains **DRAFT/UNMERGED**.
 
@@ -27,7 +29,9 @@ One new `tests/app-b0-alternate-geometry.test.js` uses a test-only module loader
 - First test commit `7b4a3c2a27209d414b27b5e6a7d13a3908e8657a` **failed** GitHub CI due to a test regex escape syntax error. Corrected to `0b5902b` without changing production. Verified [GitHub Actions 44254032526](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/44254032526), job `134631292693`: **SUCCESS, 151/151 Node tests**, static build, official HTML validation, Chromium/offline browser smoke and whitelist/whitespace steps. This is **remote CI evidence**, not a local Axiom suite run.
 - Posted [exact-head R2 review request](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/18#issuecomment-6971373114), preserving individual Harbor/Latch/Gauge/Mothlight/Flint/Kite responsibilities and independent evidence limits. The comment does not launch agents or count as their review. Current fetched PR remained draft/unmerged; Issue #14 open, Issue #11 parked/open.
 
-## Outstanding gate / handoff
+## Next action
+
+### Outstanding gate / handoff
 
 **Outcome: PARTIAL** — implemented and CI-verified the scoped regression; independent second-pass review and owner acceptance are outstanding.
 

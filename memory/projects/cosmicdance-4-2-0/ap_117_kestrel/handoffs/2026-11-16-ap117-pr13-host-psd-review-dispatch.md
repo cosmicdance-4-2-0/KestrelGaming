@@ -2,18 +2,26 @@
 schema: 1
 id: 2026-11-16-ap117-pr13-host-psd-review-dispatch
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-pr13-six-review
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-15
 sources: "Auralprint PR13 exact head 2d417adab3f28315c0cbde63048851ae6e44bca8 vs main bdead48ae672ed6834eae274c8876944a79104bc; Actions run 43844573608 verify job 133221415339; comment 6914016022; src/host/psd-session.js, src/main.js, src/config.js, docs/AP117_004_HOST_PSD_SESSION.md, tests/psd-session.test.js, app-integration.test.js, browser-smoke.mjs, ISSUE 10, Codex handoff 6911643686."
 ---
 
 # PR #13 AP117-004 — Axiom pre-review source audit and six-agent dispatch
 
-## Observed repo and CI state
+## Summary
+
+**Task outcome:** IN PROGRESS
+
+I dispatched six reviews of the first host integration in PR #13 and held the merge recommendation pending independent evidence.
+
+## Evidence
+
+### Observed repo and CI state
 
 Owner relayed Codex completion [PR #13](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/13); verified live GitHub source: **open, DRAFT, unmerged, mergeable**, branch `task/codex-ap117-004`, one commit exact head `2d417adab3f28315c0cbde63048851ae6e44bca8` against unchanged `main@bdead48ae672ed6834eae274c8876944a79104bc`. 10 modified/added files, 1069 insertions and 7 deletions. The CI workflow [43844573608](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/43844573608) at exact head completed success, and Axiom read its verify job's full log: **131/131 Node tests, zero failed/skipped**, static build, Nu HTML, Chromium offline smoke, four rendered HTML pages and whitespace pass. Local Node24/Chrome observations reported by Codex but not repeated by Axiom locally. Browser smoke reports original two canvases, PSD diagnostic, 2048/481 file cases, synthetic pause/revision, cancellation, rendering failure/recovery and BFCache; no external requests.
 
@@ -33,6 +41,12 @@ Codex initially posted [PR #13 review requests comment 6913221997](https://githu
 - Gauge: exact clock/epoch/channel/original FFT input revisions, all windows/partitions/Parseval, no second FFT.
 - Kite: capacity4+one control, M8/H1 overflow, bounded retained status, no new source/callback/timer, #11 scope.
 
-## Status / stop
+## Next action
+
+### Status / stop
 
 Issue #10 remains open until exact-host review and owner acceptance. Owner controls adoption/merge. If actual current-scope blocker appears, assign one bounded Codex correction to same draft PR then repin SHA. If reviews pass, Axiom reconciles and owner decides merge; full PSD UI remains Issue #7 and FFT CPU/GC workload Issue #11 deferred. Axiom made no application change.
+
+## Revisit when
+
+Independent reviewers report a host lifecycle defect, the task branch changes or the owner decides on integration.

@@ -2,18 +2,26 @@
 schema: 1
 id: 2026-11-14-ap117-pr9-six-review-dispatch
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-pr9-integration-audit
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-15
 sources: "Auralprint PR #9 exact head 35ae476ec8d59c300de877381f84ec7b8c59a1fa and main 0531e734a2ece59cd877ea8659069efee2e0a905; GitHub Actions workflow run 43690871559; PR #9 six-engineer dispatch comment 6891240452."
 ---
 
 # Auralprint 117 — PR #9 initial integrator check + six-engineer review dispatch
 
-## Status
+## Summary
+
+**Task outcome:** IN PROGRESS
+
+I held PR #9 for six independent reviews of complete-window delivery at `35ae476e`. The later clarification below records the owner’s instructions for publishing work.
+
+## Evidence
+
+### Status
 
 **HOLD for six independent source-pinned specialist reviews.** PR #9 is a draft, open, unmerged against accepted `main@0531e734a2ece59cd877ea8659069efee2e0a905`. Exact implementation head: `35ae476ec8d59c300de877381f84ec7b8c59a1fa`; 12 changed files, 1394 additions/11 deletions. [GitHub Actions run 43690871559](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/actions/runs/43690871559) completed successful tests, build, HTML and browser smoke (read from run summary/steps); Codex additionally reports 93 tests and diagnostics in PR body. Axiom reviewed changed spectrum delivery/stream implementation and app/config source directly, did **not** independently rerun the whole suite in a local checkout (network-restricted environment), and did not merge.
 
@@ -29,7 +37,7 @@ Review *as risks to falsify*, not as already confirmed defects: bounded staging,
 
 **Authorization:** no application code change, reviewer code edits, merge, deployment, or implemented PSD/B2 feature was authorized by this dispatch. Owner retains final merge authority.
 
-## Next
+## Next action
 
 Collect six exact-head reports, independently inspect claimed blockers, commission Codex limited repairs on same PR as needed, re-pin to changed head, repeat relevant reviews, and prepare owner-facing acceptance verdict only after review and tests.
 
@@ -38,3 +46,7 @@ Collect six exact-head reports, independently inspect claimed blockers, commissi
 **Verified from owner's direct chat clarification:** The owner explicitly instructed Codex to push its sandboxed work to GitHub and open a PR because otherwise the team could not access the implementation. My initial accusation that Codex violated Assignment 002's Git permission boundary was mistaken: I lacked the later owner-to-Codex instruction. **Withdrawn: no demonstrated procedural or authorization deviation by Codex.** Corrected the original public PR #9 note in place at [issuecomment-6891255427](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/9#issuecomment-6891255427). Correctly distinguish my authored task prompt from subsequently granted explicit owner authorization.
 
 **Ongoing Codex implementation workflow (owner established):** Isolated implementation branch/workspace, run tests and collect evidence, **push task branch and open a draft PR** for accessible independent senior reviews; do not merge, force-push protected branches, deploy or release without separate approval. Axiom project-leads and prepares Codex prompts, six Kestrel senior engineers review exact PR heads, owner retains merge authority. Review disposition remains **HOLD pending six reports**.
+
+## Revisit when
+
+A specialist reports a counterexample, the PR head changes or the owner revises the publication instructions.

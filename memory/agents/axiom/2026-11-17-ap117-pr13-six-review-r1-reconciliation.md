@@ -1,17 +1,23 @@
 ---
 schema: 1
 id: 2026-11-17-ap117-pr13-six-review-r1-reconciliation
-kind: review
+kind: decision
 scope: agent:axiom
 status: active
 evidence: observed
 author: axiom-pr13-six-review-reconciliation
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Auralprint PR13 exact head 2d417adab3f28315c0cbde63048851ae6e44bca8 vs accepted main bdead48ae672ed6834eae274c8876944a79104bc; six specialist reviews (Flint 6914505228; Latch 5935026014; Gauge 5933132570; Kite 5933194704; Harbor 5933255439; Mothlight 5918671784), Actions run 43844573608, Axiom PR13 reconciliation/correction comment 6942610980; original source src/main.js and synthetic-sine.js."
 ---
 
 # AP117-004 PR #13 — six independent reports reconciled; R1 requested, merge held
+
+## Summary
+
+Original classification was `review`.
+
+I reconciled six reviews of PR #13 and called for a bounded correction. An unchanged synthetic setting must leave a valid analysis session intact.
 
 ## Evidence
 
@@ -41,3 +47,7 @@ Request targeted new-head re-reviews: **Harbor** on invalidation/recovery, **Mot
 ## Status
 
 Application PR still draft and unmerged. Axiom only posted source-pinned PR review/correction instructions and this authorized memory; **no application implementation, Codex execution, app code commit or merge performed by Axiom**. Issue #10 host integration remains open until corrected owner acceptance; Issue #11 measurement and Issue #7 visualization separate.
+
+## Revisit when
+
+The R1 patch is available or a regression challenges the difference between a no-op setting and a true source revision.

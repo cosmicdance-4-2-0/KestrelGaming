@@ -1,19 +1,27 @@
 ---
 schema: 1
 id: 2026-11-16-ap117-004-psd-host-checkpoint-plan
-kind: design
+kind: decision
 scope: agent:axiom
-status: proposed
+status: draft
 evidence: observed
 author: axiom-psd-host-design-proposal
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-15
 sources: "Auralprint main bdead48ae672ed6834eae274c8876944a79104bc after merged PR12; issue10 proposal 6911230503; issues 7/10/11; AGENTS.md, docs/CHECKPOINTS.md, docs/AP117_002_COMPLETE_SPECTRUM_DELIVERY.md, docs/AP117_003_PSD_CONSUMER.md; src/main.js, src/config.js, src/analysis/pipeline.js, spectrum-stream.js, spectrum-delivery.js, psd-processor.js, src/audio synthetic-sine.js/pcm-buffer-source.js, index.html, tests/app-integration.test.js and browser-smoke.mjs."
 ---
 
 # Auralprint 117 — AP117-004 / CP3-B1-H1 proposed host-owned PSD consumption checkpoint
 
-## Source verification
+## Summary
+
+Original classification was `design` with status `proposed`.
+
+The proposed sequence put host integration before measurement of CPU and garbage collection costs. The interface still needed a decision.
+
+## Evidence
+
+### Source verification
 
 Owner confirms order: **Issue #10 real application PSD consumer host integration, then Issue #11 operating-envelope/GC validation.** GitHub accepted baseline `main@bdead48ae672ed6834eae274c8876944a79104bc` from owner-merged PR #12. Issue #10 remains open. Inspected actual main app composition, CP2 pipeline/sources, spectrum queue/producer/PSD consumer, source file/test/HTML, and AGENTS/checkpoint contract. Published detailed **design-only, non-implementation authorization** on [Issue #10 comment 6911230503](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/10#issuecomment-6911230503).
 
@@ -38,3 +46,7 @@ Required acceptance cases: synthetic normal continuous windows; 2048-frame WAV p
 ## Authority/next action
 
 Owner asked for a plan, not implementation. **No code/PR/merge** has been authorized or started. First challenge candidate with Flint/Latch (binding/ownership), Harbor (EOF/params/replay/faults), Mothlight (status diagnostic), Kite (bounded drain and limits), Gauge (numerical wording/source lineage). Then Axiom reconciles owner-approved interface and delegates one Codex implementation task: task branch, tests, **push and open draft PR**, preserve current baseline, no auto merge or deployments. After accepted host checkpoint, pursue Issue #11 measured operating envelope; B2 presentation stays separate Issue #7.
+
+## Revisit when
+
+The owner chooses a host interface, delivery guarantees change or the first integration exposes a lifecycle conflict.

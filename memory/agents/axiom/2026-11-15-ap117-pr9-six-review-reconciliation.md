@@ -1,19 +1,27 @@
 ---
 schema: 1
 id: 2026-11-15-ap117-pr9-six-review-reconciliation
-kind: review
+kind: decision
 scope: agent:axiom
 status: active
 evidence: observed
 author: axiom-pr9-six-review-reconciliation
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-15
 sources: "AP117 PR9 exact head 35ae476ec8d59c300de877381f84ec7b8c59a1fa; accepted main 0531e734a2ece59cd877ea8659069efee2e0a905; six independent PR9 reviews and pinned Gauge R07, Flint B47A, Harbor HC04, Latch LK28, Kite K91C, Mothlight comment; Axiom integration comment 6893415839; new issues 10 and 11; GitHub Actions 43690871559."
 ---
 
 # Auralprint 117 — PR #9 six-engineer reconciliation and project-lead verdict
 
-## Status
+## Summary
+
+Original classification was `review`.
+
+I recommended conditional acceptance of PR #9 for bounded spectrum delivery. A real consumer still had to test the contract.
+
+## Evidence
+
+### Status
 
 **SIX REVIEWS COMPLETE — CONDITIONAL GO for owner merge as a bounded, trusted-built-in complete-spectrum *delivery correctness proof*, not a production-ready multi-provider system, PSD feature or interface freeze.** Current draft PR head `35ae476ec8d59c300de877381f84ec7b8c59a1fa` against accepted still-current `main@0531e734a2ece59cd877ea8659069efee2e0a905`. Independently verified via GitHub metadata at reconciliation. [Axiom source-pinned PR comment 6893415839](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/9#issuecomment-6893415839) contains individual evidence and full decision. **Axiom did not merge or edit application files.** GitHub Actions 43690871559 successful at exact head (Node/static/HTML/Chromium steps); reported 93 passing tests attributed to CI/implementer/Gauge, not Axiom independent local full-suite execution.
 

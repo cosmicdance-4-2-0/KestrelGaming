@@ -2,18 +2,20 @@
 schema: 1
 id: 2026-11-07-ap117-cp2-harbor-recovery-reconciliation-7a8d
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: inferred
 author: axiom-review-session
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-15
 sources: "Harbor integrated CP2 audit memory/agents/harbor/2026-11-07-ap117-integrated-cp2-recovery-review-hb9d.md on agents/harbor-v1; exact source files main@7a8df54a35f4743e4c223001337d8382dda21122; CI run 42363792862."
 ---
 
 # Axiom reconciliation — Harbor CP2 recovery review
 
 ## Summary
+
+**Task outcome:** PARTIAL
 
 **Outcome: REVIEW/PROPOSAL ONLY.** Accept Harbor's **CONDITIONAL PASS** of `ap_117_KESTREL/main@7a8df54a35f4743e4c223001337d8382dda21122` as a credible independent source-executed audit. Exact `src/rendering/frame-host.js` and `src/audio/file-import.js` blobs still match Harbor's pinned source. Axiom inspected source and test definitions but did **not** independently execute Harbor's negative injection fixtures or modify application files. The merged CP2 prototype's normal input/analysis and rendering invariants are not invalidated by these exception-specific defects.
 
@@ -32,6 +34,10 @@ sources: "Harbor integrated CP2 audit memory/agents/harbor/2026-11-07-ap117-inte
 3. **Application host owns recovery policy**: report render errors without changing measurement semantics; leave explicit retry under host/user control; preserve separation of audio sample-clock advancement from rAF, with a clear decision whether transport pauses on rendering failure. Negative integrated test: Canvas exception during import notification, no disabled-control wedge, later valid file succeeds.
 4. **Independent CI correction**: replace the vacuous whitespace gate with a comparison of committed changes (ensure refs are fetched), in a separate tiny maintenance path if necessary.
 5. Recheck normal CP2 tests, synthetic/WAV import, replay, channel switch, EOF, disposal, frame reentrant restart, and exact-head browser CI. No RMS/PCM/math/source clock/schema/renderer interchange work in this correction. Owner retains integration authority.
+
+## Next action
+
+Reproduce the notification and scheduling failures independently. Agree on restart behavior before changing the import and frame loops.
 
 ## Revisit when
 

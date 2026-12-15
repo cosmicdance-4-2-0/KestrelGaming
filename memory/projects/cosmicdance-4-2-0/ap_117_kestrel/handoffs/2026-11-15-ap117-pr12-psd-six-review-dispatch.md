@@ -2,18 +2,26 @@
 schema: 1
 id: 2026-11-15-ap117-pr12-psd-six-review-dispatch
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-pr12-integration-dispatch
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-15
 sources: "Auralprint 117 PR12 exact head 0880fc8df9182cce9ed2c645e324a2d291375281; main 2957be0f2bf44ffd1865e21507f4c2ad94a34e1f; PR #12 discussion comment 6907662478; GitHub Actions run 43789892097 job 133045679451; issue #6 PSD design and #10 receipt identity, #11 deferred cost; source files src/analysis/psd-processor.js, fft-amplitude.js, tests/psd-{integration,math,lifecycle,boundary}.test.js, docs/AP117_003_PSD_CONSUMER.md."
 ---
 
 # Auralprint 117 — PR #12 initial Axiom integration assessment and six-engineer review
 
-## Repository status and evidence
+## Summary
+
+**Task outcome:** IN PROGRESS
+
+The first headless PSD implementation was ready for six independent reviews. I held the merge recommendation pending their findings.
+
+## Evidence
+
+### Repository status and evidence
 
 Owner relayed Codex completion for [draft PR #12](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/12). Verified live accepted `main@2957be0f2bf44ffd1865e21507f4c2ad94a34e1f` (PR9 accepted merge), exact current PR head `0880fc8df9182cce9ed2c645e324a2d291375281` (one commit), base exactly `2957be0f...`. PR open, draft, unmerged, **six new files, 1312 additions, no deletions**, no existing application production source change. Adds headless `src/analysis/psd-processor.js` (277 lines), 4 new test files, detailed proposed contract documentation.
 
@@ -36,6 +44,10 @@ Posted [six independent specialist source-pinned assignments on PR #12, issuecom
 
 **Axiom disposition:** **REVIEW HOLD**. Candidate suitable for six independent specialist audits; no demonstrated blocker in Axiom's preliminary source read, **not an acceptance verdict**. Owner conveys shared comment to individual Kestrel agent sessions. No Codex correction assignment until specialist findings are reconciled. PR stays draft, no app code changed or merged.
 
-## Next
+## Next action
 
 Collect six first-pass reports pinned at `0880fc8...`; review any valid blockers, commission a single narrow Codex patch if needed (same draft PR, owner-authorized push, not merge), recheck moved head and affected specialists, then issue owner-facing integration acceptance recommendation. Avoid premature contract freeze and expansion into CP3-B2 UI or FFT-work envelope.
+
+## Revisit when
+
+The six reports arrive, the PSD implementation changes or evidence contradicts the claimed numerical or resource bounds.

@@ -2,12 +2,12 @@
 schema: 1
 id: 2026-11-07-ap117-cp3b1-harbor-live-fence-0531
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-design-reconciliation-session
 created: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-15
 sources: "ap_117_KESTREL Issue #6 Harbor comment 6716755145, Axiom reconciliation 6716785731, accepted main@0531e734a2ece59cd877ea8659069efee2e0a905; Gauge G05 and Flint issue comment 6716513401."
 ---
 
@@ -15,9 +15,13 @@ sources: "ap_117_KESTREL Issue #6 Harbor comment 6716755145, Axiom reconciliatio
 
 ## Summary
 
+**Task outcome:** PARTIAL
+
 **Outcome: Harbor CONDITIONAL design PASS; Axiom proposed precise currentness/fence contract; owner D1–D4 scope approval still pending. NO PSD IMPLEMENTATION/BRANCH/PR.** Harbor independently executed accepted CP3-A functions and reproduced stale frozen ready snapshots remaining externally accessible after invalidate/reset. Harbor's stronger counterexample proved that a consumer remembering only its last accepted CP3-A revision could accept a producer revision it never consumed, *after the producer has already reset to a higher revision*. Harbor posted [full report](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/6#issuecomment-6716755145); Axiom posted [integrator reconciliation](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/6#issuecomment-6716785731). Both are design only, not claims about nonexistent B1 code.
 
-## Evidence and design consequence
+## Evidence
+
+### Evidence and design consequence
 
 Actual CP3-A `createSpectrumStream` preserves a frozen ready object and revision across a partial input block, then increments its live producer revision on `invalidate` and `reset`. Observed example: rev2 ready, rev3 invalidated, rev4 reset/unavailable, rev5 new epoch ready. Distinct old rev2/rev3 ready objects retain ready text forever as immutable historical snapshots; this is correct snapshot behavior. A dependent PSD adapter cannot infer currentness solely from snapshot's `status` or `revision > lastConsumed`. A reset fence must use the **live upstream's current revision**, even if the PSD consumer missed intermediate ready events.
 
@@ -34,6 +38,10 @@ Actual CP3-A `createSpectrumStream` preserves a frozen ready object and revision
 **Recommended D1–D4:** C only for existing complete CP3-A windows, same window parameters, unaveraged high-variance modified periodogram, latest externally observable CP3-A publication only, supported rectangular/periodic-Hann positive-S1 current FFT method; no Welch/history/independent detrend/window. Axiom recommends this intentionally limited B1. These product scope choices still require owner approval, and Harbor's condition is not an owner decision.
 
 No code implementation, application PR, merge, CP3-B2 or CP4 work was created by this design reconciliation. Next actual implementation PR must pin accepted main, commit B1 contract and targeted negative tests, then get Gauge numerical, Flint boundary and Harbor lifecycle review.
+
+## Next action
+
+Test replay of an older ready snapshot after reset against the proposed live-producer check. Resolve the remaining scope decisions with the owner.
 
 ## Revisit when
 

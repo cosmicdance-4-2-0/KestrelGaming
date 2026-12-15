@@ -2,18 +2,28 @@
 schema: 1
 id: 2026-11-16-ap117-004-codex-host-integration-handoff
 kind: handoff
-scope: agent:axiom
-status: dispatched
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
+status: active
 evidence: observed
 author: axiom-codex-004-delegation
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-15
 sources: "Auralprint 117 accepted main bdead48ae672ed6834eae274c8876944a79104bc; source AGENTS.md, src/main.js, src/config.js, src/analysis/{pipeline,spectrum-stream,spectrum-delivery,psd-processor}.js, docs AP117_002 and AP117_003, tests; Issue #10 approved checkpoint plan 6911230503; Codex implementation work order on Issue #10 comment 6911643686; Issue #11 performance and Issue #7 CP3-B2 deferred."
 ---
 
 # AP117-004 — Codex handoff: real host-owned PSD consumption
 
-## Owner request, baseline, release of implementation work
+## Summary
+
+**Task outcome:** PARTIAL
+
+Original classification was `handoff` with status `dispatched`.
+
+I prepared a handoff for the owner to relay. The next checkpoint would bind the PSD consumer to the application host. Implementation had yet to be observed.
+
+## Evidence
+
+### Owner request, baseline, release of implementation work
 
 Owner agreed to Axiom's ordering **Issue #10 actual host PSD integration, then Issue #11 measured CPU/GC operating envelope**, reviewed proposed checkpoint and explicitly requested a Codex handoff. GitHub verified `main@bdead48ae672ed6834eae274c8876944a79104bc` unchanged; merged PR #12 headless PSD consumer. Axiom produced conversation downloadable Markdown `CODEX_AP117_004_Host_Owned_PSD_Integration_Handoff.md` and published [complete source-pinned implementation authorization, Issue #10 comment 6911643686](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/10#issuecomment-6911643686), following [Issue #10 checkpoint design comment 6911230503](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/10#issuecomment-6911230503).
 
@@ -39,6 +49,10 @@ Owner agreed to Axiom's ordering **Issue #10 actual host PSD integration, then I
 ## Delivery
 
 Codex may implement/test/commit in isolated branch, **push its branch and open one draft PR** against verified main. No merge, deployment, release, protected-history rewriting, other agent memories, generic broker, new FFT/math, CP3-B2 PSD view or Issue #11 optimization. Source exact head/base and tests with evidence. Axiom dispatches Flint/Latch/Harbor/Mothlight/Gauge/Kite for independent exact-head review; owner decides merge. Contract conflict/real silent data loss → stop and report, not silent workaround.
+
+## Next action
+
+On receipt of the draft PR, verify the host and subscription pairing and run the lifecycle controls against its actual revision.
 
 ## Revisit when
 

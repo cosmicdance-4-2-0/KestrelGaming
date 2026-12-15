@@ -1,19 +1,27 @@
 ---
 schema: 1
 id: 2026-11-15-ap117-pr12-r1-constructor-admission-review
-kind: review
+kind: decision
 scope: agent:axiom
 status: active
 evidence: observed
 author: axiom-pr12-r1-review
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-12-15
 sources: "Auralprint PR #12 second commit 2acfeb9daf3b5714424455afc64bcffd237c23d7 parent 0880fc8df9182cce9ed2c645e324a2d291375281; accepted main 2957be0f2bf44ffd1865e21507f4c2ad94a34e1f; CI 43824257458 job 133154208864; Axiom PR comment 6910307463."
 ---
 
 # Auralprint 117 — PR #12 constructor admission R1 corrected, focused re-review pending
 
-## Exact state
+## Summary
+
+Original classification was `review`.
+
+I verified the constructor correction in PR #12 at `2acfeb9d`. Focused review of the new limit remained open.
+
+## Evidence
+
+### Exact state
 Owner confirmed Codex completed R1 on existing draft PR #12. Verified connected GitHub PR metadata: **open, draft, unmerged**; new `head=2acfeb9daf3b5714424455afc64bcffd237c23d7`, parent `0880fc8df9182cce9ed2c645e324a2d291375281`; base/main `2957be0f2bf44ffd1865e21507f4c2ad94a34e1f` unchanged.
 
 **R1 diff observed:** commit 2acfeb9, 3 files, 55 lines added and 9 deleted. Modified only `src/analysis/psd-processor.js`, `tests/psd-boundary.test.js`, `docs/AP117_003_PSD_CONSUMER.md`. The `windowDescriptor` validator now accepts passed `maxFftFrames`, validates safe integer ≥4 and `fftFrames<=maxFftFrames` before the Hann weight loop, and removes the ungrounded `2 ** 30` ceiling. Same accepted upstream `fft-amplitude.js` rule. New test negative M8/H4/Nfft32768/max16384, malformed/absent limit and `Math.cos` not called on rejection; positive legal M8/H4/Nfft16384/max16384 no signal FFT performed. Documentation now clearly distinguishes rejecting `take(receiptA)` from guaranteeing a real host bound the intended native subscription; Issue #10's *future host wiring* remains open.

@@ -1,17 +1,25 @@
 ---
 schema: 1
 id: 2026-11-17-ap117-pr13-post-harness-crash-status
-kind: review
+kind: fact
 scope: agent:axiom
 status: active
 evidence: observed
 author: axiom-pr13-recovery-snapshot
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "Auralprint PR13 head 2d417adab3f28315c0cbde63048851ae6e44bca8 and main bdead48ae672ed6834eae274c8876944a79104bc; PR13 timeline specialist comments as of 2026-11-17; CI 43844573608; Latch branch agents/latch-v1 head 36d3c8a and tree with no PR13 review; issues 10/11 open."
 ---
 
 # Auralprint AP117-004 PR #13 — recovered harness state, pending sixth reviewer
+
+## Summary
+
+Original classification was `review`.
+
+After the reported session crash I recovered the PR #13 review state from GitHub. The merge remained on hold while the sixth report was missing.
+
+## Evidence
 
 User reported harness session crash and asked for current state. Connected GitHub verification found no lost committed engineering work:
 - [PR #13](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/13) **open, draft, unmerged, mergeable**, one commit exact head `2d417adab3f28315c0cbde63048851ae6e44bca8`, accepted base/live main `bdead48ae672ed6834eae274c8876944a79104bc` unchanged.
@@ -38,3 +46,7 @@ User reported harness session crash and asked for current state. Connected GitHu
 4. Keep [Issue #10](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/10) open until actual host acceptance; [Issue #11](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/issues/11) and CP3-B2 Issue #7 remain deferred.
 
 **Axiom current disposition: REVIEW HOLD**, not merge ready. No Auralprint code changed by Axiom. This file is the continuity snapshot after reported harness crash.
+
+## Revisit when
+
+Latch’s report becomes available, a corrective revision lands or a change in the remote PR invalidates the recovered state.

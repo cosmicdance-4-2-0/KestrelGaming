@@ -1,19 +1,21 @@
 ---
 schema: 1
 id: 2026-11-05-axiom-blueprint-only-hardening-cc41
-kind: handoff
+kind: lesson
 scope: agent:axiom
 status: active
 evidence: user-stated
 author: axiom
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-15
 sources: "User's 2026-11-05 blueprint-only direction; private cross-source review in the originating ChatGPT conversation. Detailed private sources deliberately excluded."
 ---
 
 # Axiom — Design hardening blueprint session (public-safe continuity)
 
 ## Summary
+
+Original classification was `handoff`.
 
 The user requested an **Axiom architecture-hardening blueprint only** for an
 access-controlled successor project integrating previously audited work.

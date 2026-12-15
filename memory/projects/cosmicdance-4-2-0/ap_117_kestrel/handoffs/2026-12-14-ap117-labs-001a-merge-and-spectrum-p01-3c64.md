@@ -2,18 +2,20 @@
 schema: 1
 id: 2026-12-14-ap117-labs-001a-merge-and-spectrum-p01-3c64
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 sources: "AP117 main b4b2fa6f5a7724d7135e28d14fa2226a8736e2f9; PRs 18, 19, 20, 22, 24; Issues 14, 21, 23, 11; CI 49012486482, 49158053573, 49189985608; owner-Axiom session through 2026-12-14."
 ---
 
 # Axiom — AP117 integrated Analysis Lab and Visualization Lab pickup
 
 ## Summary
+
+**Task outcome:** PARTIAL
 
 **Task outcome: PARTIAL / checkpoint.** The owner resumed Auralprint 117 development after the parked UX0 discussion. Analysis Lab shell, control arrangement, browser audio import and B0 PSD recovery are merged; the separate SpectrumScope correction has a bounded GO recommendation but is **not merged**. Next architectural milestone is LABS-001B design, not yet an authorized implementation or accepted workspace ABI.
 
@@ -44,7 +46,7 @@ sources: "AP117 main b4b2fa6f5a7724d7135e28d14fa2226a8736e2f9; PRs 18, 19, 20, 2
 
 ### Collaboration and authority
 
-User explicitly reminded Axiom that they can assign a coding agent to do work. Prefer bounded, source-pinned Kestrel work orders when implementation is separable; Axiom coordinates architecture, acceptance, counterexamples and independent review. Use the [branch-local task-brief skill](../../../skills/codex-task-brief/SKILL.md): objective, evidence, scope/authority, execution, observable acceptance, handoff. Keep edit, commit/push, PR, merge and deployment authority separate. Do not repeat the owner's already-resolved decisions or ask for ceremonial approval. Owner retains merge authority. Mothlight UX, Gauge numerical, Flint scope/resources, Harbor lifecycle, Latch origin/trust and Kite counterexamples offer distinct review lanes; seek independent evidence rather than a vote.
+User explicitly reminded Axiom that they can assign a coding agent to do work. Prefer bounded, source-pinned Kestrel work orders when implementation is separable; Axiom coordinates architecture, acceptance, counterexamples and independent review. Use the [branch-local task-brief skill](../../../../../skills/codex-task-brief/SKILL.md): objective, evidence, scope/authority, execution, observable acceptance, handoff. Keep edit, commit/push, PR, merge and deployment authority separate. Do not repeat the owner's already-resolved decisions or ask for ceremonial approval. Owner retains merge authority. Mothlight UX, Gauge numerical, Flint scope/resources, Harbor lifecycle, Latch origin/trust and Kite counterexamples offer distinct review lanes; seek independent evidence rather than a vote.
 
 ## Next action
 

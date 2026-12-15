@@ -2,18 +2,26 @@
 schema: 1
 id: 2026-11-14-ap117-codex001-review-implementation002-handoff
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-codex-delegation-session
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-15
 sources: "Human-relayed CODEX-AP117-001 planning report; independently inspected Auralprint main@0531e734a2ece59cd877ea8659069efee2e0a905 AGENTS.md, src/config.js, src/analysis/spectrum-stream.js, docs/CHECKPOINTS.md and package.json; Issue #8 Axiom review comment 6890580687."
 ---
 
 # Auralprint 117 — Codex plan review and implementation delegation
 
-## Assignment #1: Codex planning report
+## Summary
+
+**Task outcome:** PARTIAL
+
+I recommended a bounded implementation trial of per-subscriber spectrum delivery. The planning report left staging costs and overrun behavior to prove in code.
+
+## Evidence
+
+### Assignment #1: Codex planning report
 
 Human relay provided Codex's read-only planning report recommending **bounded per-subscriber pull delivery** via a private per-`accept` transaction, preserving `createSpectrumStream.accept/readCurrent/isCurrent` and `ap117.spectrum/1`. Proposed `subscribeComplete({capacityObservations})` with `take/readStatus/resync/dispose`, optional producer `dispose()`, generation and BigInt ordinal per completed window distinct from existing CP2 and spectral revisions. Requested sticky per-subscriber overflow, no callbacks during `accept`, entire-waveform finiteness/metadata validation before externally observable commit, source-epoch/currentness fencing, atomic handling of failed late PCM sample, terminal EOF drain, CONFIG-governed resource limits.
 
@@ -30,6 +38,10 @@ Published [Issue #8 design integration review](https://github.com/cosmicdance-4-
 
 **Implementation assignment:** A self-contained Codex brief `CODEX_AP117_002_Complete_Spectrum_Delivery_Implementation.md` was generated in the human conversation as a downloadable file, and handed back to owner for manual Codex execution. No Codex session has been launched by Axiom; no application code, PR, push, or merge was made in this turn. The prompt allows local isolated task-branch edits/test/commits, disallows push/PR/merge/deploy, and requires exact tests plus senior review after a diff exists.
 
-## Next
+## Next action
 
 Owner forwards CODEX-AP117-002 to Codex and relays its diff/results. Axiom reviews exact resulting branch/commit. Gauge, Flint and Harbor lead math/ownership/lifecycle audits, with targeted Latch, Kite, Mothlight attention. Owner makes final adoption/merge decisions. Revisit on changed accepted baseline, resource-budget blocker, or any discovered interface conflict.
+
+## Revisit when
+
+The accepted baseline changes, staging exceeds its budget or the proposed subscription conflicts with an existing interface.

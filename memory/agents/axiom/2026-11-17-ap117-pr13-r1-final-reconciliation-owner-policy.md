@@ -1,19 +1,27 @@
 ---
 schema: 1
 id: 2026-11-17-ap117-pr13-r1-final-reconciliation-owner-policy
-kind: review
+kind: decision
 scope: agent:axiom
-status: conditional-acceptance
+status: active
 evidence: observed
 author: axiom-pr13-r1-final-review
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-12-15
 sources: "AP117 PR13 new head bce44420bb7053556a10d40fef97afd91ad9c499, base/main bdead48ae672ed6834eae274c8876944a79104bc, parent first review 2d417adab3f28315c0cbde63048851ae6e44bca8; Flint 6943064900; Mothlight 5935307366; Harbor 5935383731; CI 44047034181 job 133915182137; Axiom final PR comment 6943250640."
 ---
 
 # AP117-004 / PR #13 — R1 final three-review reconciliation, conditional merge GO
 
-## Source-pinned state
+## Summary
+
+Original classification was `review` with status `conditional-acceptance`.
+
+I recommended a conditional GO on the corrected PR #13. The owner still had to decide whether the prototype could keep PSD on hold after a genuine edit.
+
+## Evidence
+
+### Source-pinned state
 
 User reported all three targeted R1 reviews in. GitHub connector verified [PR #13](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/13) remains open **draft**, unmerged and mergeable at exact head `bce44420bb7053556a10d40fef97afd91ad9c499`, accepted base/main `bdead48ae672ed6834eae274c8876944a79104bc`, 2 commits. R1 changes exactly four paths +162/-16, no native handle session, FFT or PSD mathematical/schema, source module, CONFIG budgets or rendering scheduler change. [Axiom final integration comment](https://github.com/cosmicdance-4-2-0/ap_117_KESTREL/pull/13#issuecomment-6943250640) published on same PR.
 
@@ -36,3 +44,7 @@ User reported all three targeted R1 reviews in. GitHub connector verified [PR #1
 Issue #10 host integration gate can be marked satisfied only after owner merge/explicit acceptance for this bounded trusted host. Issue #11 CPU/GC/source operating envelope and #7 PSD graphical view remain open/deferred; no hostile plugin/same-realm authentication or device realtime guarantee.
 
 When owner accepts and merges: verify main merge SHA, journal accepted checkpoint/limits, then plan Issue #11 measured operating envelope. If PR SHA/base moves before merge, repin diff and CI.
+
+## Revisit when
+
+The owner decides on hold-on-break behavior or a change to the head, base or review evidence affects the conditional recommendation.

@@ -7,7 +7,7 @@ status: active
 evidence: observed
 author: axiom
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-15
 sources: "KestrelGaming PR #6 base 4fdc83e1d1bc0f61fa6402bbcb301d5da34fc38a, initial head 1c7bd337db3b6d2ff1660a6d690569529ae7138e and follow-up head b34202540eb4c860caa732ef8f98b23529d12bd3; exact Git blob for follow-up tools/validate_team_contracts.py b25dce67ea2ca2cc4c71ddce0772d60b106ac78c; 48 isolated local Python probes on 2026-11-06; Axiom previously published CP4 independent review a8f2."
 ---
 
@@ -27,7 +27,7 @@ Reran previous five mutations using source-matched new validator: duplicate conf
 
 1. **P1/P2 — linked branch target contradicts canonical home locator.** The operative first and second cells can read `Lead — Axiom` and `[`agents/axiom-v1`](https://github.com/cosmicdance-4-2-0/KestrelGaming/tree/agents/flint-v1)` and the validator returns `[]`. Relative unrelated targets and `javascript:alert` also return `[]`, because `_check_composition()` captures only the displayed code label and permits any non-whitespace link target. **Expected:** reject a clickable home URL that does not resolve to the same canonical agent branch; **actual:** accepted. This is a machine-parsable mismatch and manual pickup hazard, not arbitrary prose semantics. Small correction: compare an optional link destination with the canonical repository + branch locator (or explicitly constrain/forbid linked form and update the real Architects accordingly), preserving unlinked code labels. Test the existing real Architects GitHub URLs and intentional wrong-branch links.
 2. **P2 — catalog claims navigation using a multi-line inline code span.** Source:
-   `Example: \`not a link\n[The Architects](architects/TEAM.md)\nstill not a link\``.
+   `` Example: `not a link\n[The Architects](architects/TEAM.md)\nstill not a link` ``.
    A CommonMark parser renders the entire example as code without an anchor, but `_operative_markdown()` masks inline code one line at a time, so `_catalog_has_team()` sees a fake link and returns true. **Expected:** missing catalog registration; **actual:** `validate_team_contracts()==[]`. Another no-navigation example `<div data-note="[The Architects](architects/TEAM.md)"></div>` also passes because the link text is inside an HTML attribute. Minimal remedy: fail closed or mask supported multi-line inline code, and do not accept link syntax solely inside HTML tag attributes; add these tests. The documentation explicitly claims inline code and hidden references do not register a team.
 
 These are semantic reference integrity failures within machine-readable syntax; a general Markdown parser or unconstrained prose keyword policing is unnecessary.

@@ -2,18 +2,20 @@
 schema: 1
 id: 2026-11-06-ap117-cp2-ingress-correction-a6e3
 kind: handoff
-scope: agent:axiom
+scope: project:cosmicdance-4-2-0/ap_117_kestrel
 status: active
 evidence: observed
 author: axiom-implementation-session
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-15
 sources: "Owner authorized CP2 corrections after Axiom/Gauge review; ap_117_KESTREL CP2 PR #2 at 47ac4006bdfc717c47f8f79b8497d90c1455362d; GitHub Actions 42334397964."
 ---
 
 # Axiom CP2 corrective checkpoint — ingress state machine and verification
 
 ## Summary
+
+**Task outcome:** COMPLETE
 
 **Outcome: COMPLETE bounded implementation and verification; awaiting independent re-review/owner integration.** Owner directed Axiom to implement the previously proposed CP2 source-continuity corrections. Application PR #2 now targets `main`, branch `foundation/axiom-file-pcm-cp2`, head `47ac4006bdfc717c47f8f79b8497d90c1455362d`. The application remains unmerged.
 
