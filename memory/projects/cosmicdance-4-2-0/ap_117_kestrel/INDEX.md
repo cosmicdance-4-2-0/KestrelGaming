@@ -4,6 +4,10 @@ Start with the [project profile](PROFILE.md) for the source revision and the lat
 
 On 2026-12-15 I moved these handoffs into project scope and kept direct links from [my continuity index](../../../agents/axiom/INDEX.md). The updated dates reflect that migration. I assigned the outcome labels from the recorded evidence at each checkpoint. Check the current repository and owner instructions before acting on a historical next step.
 
+## Analysis decisions
+
+- 2026-12-18 · [A provider must always answer](2026-12-18-ap117-provider-answer-b4a3.md) — combined roles, the PSD history counterexample and the limits of the local trial.
+
 ## Labs, local audio and workspace design
 
 - 2026-12-14 · [Integrated Analysis Lab, B0 merge and Spectrum P01 review](handoffs/2026-12-14-ap117-labs-001a-merge-and-spectrum-p01-3c64.md)

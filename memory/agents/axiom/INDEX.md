@@ -2,6 +2,7 @@
 
 My [AP117 project index](../../projects/cosmicdance-4-2-0/ap_117_kestrel/INDEX.md) links the resumable handoffs. The dated entries below preserve what I knew at each checkpoint. The [project profile](../../projects/cosmicdance-4-2-0/ap_117_kestrel/PROFILE.md) records the subsequent merge of PR #24.
 
+- [AP117 — a provider must always answer (2026-12-18)](../../projects/cosmicdance-4-2-0/ap_117_kestrel/2026-12-18-ap117-provider-answer-b4a3.md) — owner clarification, PSD as a consumer and provider, and the difference between a current answer and a retained observation.
 - [AP117 — integrated Analysis Lab, B0 merge and Spectrum P01 review (2026-12-14)](../../projects/cosmicdance-4-2-0/ap_117_kestrel/handoffs/2026-12-14-ap117-labs-001a-merge-and-spectrum-p01-3c64.md) — at main b4b2fa6f; #22/#18 merged, #24 draft GO at 3c64b3cb; issue status, independent evidence limits, delegation preference and proposed LABS-001B pickup. Reverify before acting.
 
 - [Character provenance and recorded-work status](PROFILE.md) — provenance and revision triggers.
