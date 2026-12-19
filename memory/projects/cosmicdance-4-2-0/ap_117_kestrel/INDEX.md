@@ -10,6 +10,7 @@ On 2026-12-15 I moved these handoffs into project scope and kept direct links fr
 
 ## Labs, local audio and workspace design
 
+- 2026-12-18 · [Transport, simultaneous L/C/R and the PSD scope](2026-12-18-ap117-transport-center-and-scopes.md) — owner wants and the two labeled Center modes.
 - 2026-12-14 · [Integrated Analysis Lab, B0 merge and Spectrum P01 review](handoffs/2026-12-14-ap117-labs-001a-merge-and-spectrum-p01-3c64.md)
 - 2026-11-18 · [AP117 UX0 parked workstream and new-task pickup](handoffs/2026-11-18-ap117-ux0-parked-handoff-9a2d.md)
 - 2026-11-17 · [PR #19 browser-decoded audio import](handoffs/2026-11-17-ap117-pr19-browser-audio-import-8b54.md)
