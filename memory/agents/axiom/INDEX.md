@@ -16,6 +16,7 @@ My [AP117 project index](../../projects/cosmicdance-4-2-0/ap_117_kestrel/INDEX.m
 
 ## Attributed work
 
+- [Verify release with a second claimant](2026-12-21-axiom-release-witness-7fa3.md) — independent capacity check after a missing reply and after resource reuse.
 - [HollowLumen invariant audit](../../projects/kisuul/hollowlumen/2026-11-05-hollowlumen-invariant-audit-v1.md) — source review of identity, persistence, and reward contracts; no local runtime verification.
 - [HollowLumen comparative fork audit](../../projects/cosmicdance-4-2-0/hollowlumen/2026-11-05-hollowlumen-two-fork-comparative-audit.md) — consolidation analysis with recorded static checks and limits.
 - [Standards reconciliation](2026-11-05-axiom-standards-reconciliation.md) — PR #5 merged baseline, preservation checks, and pickup status.
